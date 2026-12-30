@@ -1,0 +1,1429 @@
+ace|Top card in the deck
+act|Part of a play
+add|Do some sums
+age|Number on a birthday cake
+ago|In the past
+aid|Lend a hand to
+aim|Point at a target
+air|What fills a balloon
+ale|Pub pour
+all|Every last bit
+and|Peanut butter ___ jelly
+ant|Tiny picnic crasher
+ape|Gorilla or gibbon
+arc|Rainbow's shape
+are|"How ___ you?"
+arm|Sleeve filler
+art|Museum display
+ash|Campfire leftovers
+ask|Pose a question
+ate|Had dinner
+awe|Jaw-dropping feeling
+bad|Like spoiled milk
+bag|Tote, for one
+bat|Cave hanger
+bed|Place for a pillow
+bee|Hive resident
+bet|Wager
+bit|Tiny piece
+bus|Ride with many stops
+car|Garage occupant
+cat|Purring pet
+cop|Badge wearer
+cot|Camp bed
+cup|Tea holder
+dad|Teller of groan-worthy jokes
+den|Lion's lair
+dew|Morning moisture on grass
+dog|Fetch player
+ear|Place for a stud
+eat|Have a bite
+eel|Slippery swimmer
+egg|Omelet need
+ego|Big head's problem
+elf|Santa's helper
+end|Finish line, for one
+era|Historical period
+eve|December 31, for one
+eye|Storm's center
+fan|Cheering spectator
+far|Not close
+fee|ATM charge
+fig|Fruit in a Newton
+fun|Good time
+gas|Station purchase
+gel|Hair styling goop
+gem|Ruby or emerald
+hat|Beret or fedora
+hen|Coop layer
+her|Not him
+hip|Joint that's also cool
+hot|Like a sauna
+ice|Rink surface
+ink|Tattoo artist's need
+ion|Charged particle
+its|"Every dog has ___ day"
+jam|Toast topper
+key|Lock opener
+lap|Sitting cat's spot
+led|Was in front
+leg|Pants part
+let|Allow
+lid|Jar topper
+lip|Place for balm
+lot|Place to park
+mad|Steaming
+man|Chess piece, informally
+map|You-are-here display
+mat|Yoga class need
+men|Barbershop quartet, often
+net|Tennis court divider
+new|Fresh out of the box
+nod|Silent yes
+oak|Tree that starts as an acorn
+oar|Rowboat need
+oat|Kind of milk at a coffee shop
+odd|Like 3, 5 and 7
+oil|Salad dressing ingredient
+old|Not young
+one|Lowest whole dollar bill
+ore|Miner's find
+our|Belonging to us
+out|Umpire's call
+owe|Be in debt
+owl|Hooting bird
+own|Have
+pad|Lily's leaf
+pal|Buddy
+pan|Skillet
+pat|Gentle tap
+pea|Pod occupant
+pen|Ink-filled writer
+pet|Goldfish or hamster
+pie|Dessert with a crust
+pit|Peach's center
+pot|Stew holder
+rag|Cleaning cloth
+ram|Male sheep
+ran|Hustled
+rat|Subway scurrier
+raw|Like sushi fish
+red|Stop sign color
+rib|Barbecue order
+rot|Go bad
+row|Line of seats
+rug|Living room floor cover
+run|Jog
+sad|Feeling blue
+sat|Took a chair
+saw|Carpenter's cutter
+sea|Pirate's place
+set|Tennis match unit
+sew|Use a needle and thread
+she|That woman
+ski|Glide down a slope
+sky|Where clouds hang out
+son|Boy, to his parents
+spa|Place for a massage
+sun|Center of our solar system
+tab|Browser window part
+tan|Beachgoer's goal
+tap|Faucet
+tar|Road-paving goo
+tax|April payment
+tea|Boba shop drink
+ten|Perfect score, often
+the|Most common English word
+tie|Neckwear with a knot
+tin|Metal in bronze
+tip|Extra for a server
+toe|Sock hole poker
+ton|2,000 pounds
+top|Spinning toy
+toy|Teddy bear, for one
+two|Number needed to tango
+urn|Fancy vase
+use|Put to work
+van|Moving vehicle
+vet|Pet doctor
+war|Card game where the higher card wins
+wet|Like a towel after a swim
+win|Come in first
+yes|Answer to a proposal, ideally
+yet|"Are we there ___?"
+zen|Totally calm
+able|Having what it takes
+ache|Dull pain
+acre|Farm measurement
+aged|Like fine cheddar
+also|In addition
+area|Length times width
+aria|Opera solo
+arts|Crafts' partner
+atom|Molecule part
+aunt|Cousin's mom
+away|Out of town
+bake|Make cookies
+bale|Hay bundle
+band|Group on tour
+bare|Like feet at the beach
+bead|Necklace piece
+bean|Burrito filler
+bear|Honey-loving animal
+beat|Drummer's responsibility
+bell|End-of-class ringer
+bend|Yoga move
+best|Better than all the rest
+bird|Feathered flier
+bite|Mosquito's mark
+boat|Marina sight
+bone|Dog's buried treasure
+cafe|Spot for a latte
+cake|Birthday dessert
+calm|Free of worry
+cane|Candy ___
+care|Give a hoot
+cart|Grocery store roller
+case|Phone protector
+cast|All the actors in a movie
+cave|Bat's home
+chat|Friendly talk
+clam|Chowder ingredient
+coal|Naughty kid's stocking stuffer
+coat|Winter wear
+code|Programmer's output
+cone|Ice cream holder
+cope|Deal with it
+core|Apple's center
+corn|Food on a cob
+cost|Price tag info
+crab|Sideways walker
+dare|Truth's alternative
+date|Dinner and a movie, perhaps
+deal|Hand out cards
+dear|Letter opener
+deer|Animal with antlers
+diet|Kind of soda
+dine|Eat, fancily
+dirt|Gardener's medium
+dome|Igloo's shape
+done|"Finished!"
+door|Knocker's place
+dose|Amount of medicine
+dove|Bird of peace
+drip|Leaky faucet sound
+drop|Let go of
+earn|Make, as money
+ease|Lack of difficulty
+east|Sunrise direction
+easy|Like Monday's crossword
+edge|Cliff's danger spot
+edit|Fix a typo, say
+else|"What ___ is new?"
+epic|Really long and heroic
+even|Like 2, 4 and 6
+ever|"Happily ___ after"
+exit|Way out
+face|Emoji, often
+fair|Place for a Ferris wheel
+fame|Star's status
+fare|Taxi charge
+farm|Barn's place
+fast|Like a cheetah
+fear|What a scary movie plays on
+feat|Impressive accomplishment
+fire|Marshmallow toaster
+flat|Tire trouble
+foam|Latte topper
+gate|Airport waiting spot
+gear|Bicycle part
+goal|Soccer score
+goat|Animal, or the best ever
+gold|First-place medal
+hair|It's cut in a salon
+hare|Tortoise's rival
+hate|Really can't stand
+heal|Get better
+hear|Pick up sound
+heat|Oven's output
+herb|Basil or thyme
+here|"Present!"
+hero|Cape wearer, maybe
+hide|Seek's partner
+hire|Give a job to
+hole|Donut's center
+home|Where the heart is
+hope|Optimist's feeling
+hose|Garden waterer
+idea|Lightbulb moment
+idle|Doing nothing
+iron|Wrinkle remover
+item|Shopping list entry
+kale|Trendy salad green
+lace|Shoe tie
+lake|Canoe's place
+lamp|Genie's home
+lane|Bowling alley alley
+late|Not on time
+lead|Pencil filler
+leaf|Fall faller
+lean|Rest against a wall
+less|Not as much
+lime|Margarita fruit
+line|Theme park wait
+lion|Animal with a mane
+loan|Bank offering
+lone|Like a certain Ranger
+lose|Fail to win
+love|Zero, in tennis
+mail|Letters and such
+male|Like a rooster
+mane|Horse's hair
+mask|Halloween cover-up
+meal|Lunch or dinner
+mean|Not very nice
+meat|Butcher's stock
+melt|What snowmen do in spring
+menu|List at a restaurant
+mild|Not-so-hot salsa
+mile|Four laps around a track, roughly
+mine|Not yours
+mint|Mojito herb
+mole|Backyard burrower
+moon|Tide controller
+more|Greedy person's request
+name|Badge info
+near|Close by
+neat|Tidy
+nest|Robin's home
+nine|Lives a cat supposedly has
+none|Zilch
+nose|Clown's red feature
+note|Musical symbol
+once|"___ upon a time"
+only|Just
+open|Sign in a shop window
+oven|Pizza place
+over|"Game ___"
+pace|Runner's speed
+page|Book part
+pain|"No ___, no gain"
+pale|Like a ghost
+park|Place for a picnic
+past|History class subject
+path|Hiker's route
+peal|Ring, as bells
+pear|Bartlett or Bosc
+pine|Christmas tree type
+pint|Ice cream amount
+plan|Blueprint
+plot|What happens in a novel
+poem|Haiku or limerick
+pole|Flag holder
+pore|Tiny skin opening
+race|Marathon, for one
+rain|Umbrella's enemy
+rare|Like a bloody steak
+rate|Give stars to
+read|Enjoy a novel
+real|Not fake
+rear|Back end
+rent|Tenant's payment
+rest|Take a breather
+rice|Sushi need
+ride|Roller coaster, for one
+ring|Engagement gift
+road|Chicken's crossing
+roam|Wander
+role|Actor's part
+rose|Valentine's Day flower
+rope|Tug-of-war need
+ruin|Totally spoil
+safe|Spot for valuables
+sail|Boat's wind catcher
+sale|Black Friday event
+salt|Pretzel topping
+same|Identical
+sand|Castle material at the beach
+save|Click the disk icon
+scan|Use a QR code
+seal|Barking circus animal
+seat|Musical chairs prize
+seed|Watermelon spit-out
+send|Email button
+shoe|Horse's footwear
+sing|Do karaoke
+site|Place on the web
+slam|Shut loudly
+slap|High five, basically
+sled|Snow day ride
+snap|Finger sound
+soap|Shower bar
+sold|Auctioneer's shout
+sole|Shoe bottom
+solo|All alone
+some|Not all
+song|Playlist item
+sore|Achy after a workout
+star|Twinkler in the night sky
+stem|Flower part
+step|Staircase part
+stop|Red light's message
+tale|Fairy story
+tame|Not wild
+tape|Gift-wrapping need
+teal|Blue-green
+team|Group in matching jerseys
+tear|Crier's drop
+tent|Camper's shelter
+test|Exam
+tide|Moon-driven ocean motion
+time|Clock's info
+tire|Car's spare
+tone|Quality of voice
+tore|Ripped
+tree|Place for a swing
+trap|Mouse catcher
+trim|Quick haircut
+vase|Flower holder
+vest|Three-piece suit piece
+vine|Tarzan's transport
+wait|"Hold on a second!"
+wave|Surfer's need
+wear|Have on
+west|Sunset direction
+wine|Merlot or malbec
+wire|Electrician's need
+wise|Like an owl
+yard|Three feet
+year|365 days, usually
+zero|Lowest possible score
+actor|Oscar hopeful
+adore|Love to pieces
+agent|007, for one
+aglow|Lit up
+alarm|Morning noisemaker
+album|Vinyl purchase
+alert|Phone notification
+alien|Visitor from outer space
+alone|Without any company
+amber|Fossil-holding resin
+angel|Tree topper
+apple|Teacher's gift, classically
+apron|Chef's wear
+arena|Concert venue
+arise|Get up
+aroma|Bakery's lure
+aside|Joking ___
+atlas|Book of maps
+avoid|Steer clear of
+award|Trophy or plaque
+bagel|Lox's base
+baker|Bread maker
+baton|Relay race need
+beach|Place for a sandcastle
+beard|Santa's facial feature
+berry|Smoothie ingredient
+blade|Ice skate part
+blast|Really great time
+blaze|Big fire
+bland|Lacking flavor
+board|Surfer's need
+boast|Brag
+brain|Skull's contents
+brave|Like a firefighter
+bread|Sandwich need
+bride|Wearer of a veil
+cabin|Log dwelling
+camel|Desert animal with a hump
+candy|Trick-or-treater's haul
+canoe|Paddler's craft
+caper|Pickled bagel topping
+cargo|Pants with lots of pockets
+carol|December door-to-door song
+cedar|Closet wood
+chair|Table's partner
+chase|Exciting part of an action film
+cheer|Pom-pom waver's shout
+chess|Game with rooks
+cider|Fall apple drink
+clean|Spotless
+clear|Like a cloudless sky
+clone|Exact copy
+coast|Where land meets sea
+cobra|Hooded snake
+cocoa|Drink with marshmallows
+comet|One of Santa's reindeer
+coral|Reef material
+court|Judge's place
+cover|Blanket hog's haul
+crane|Origami bird
+crate|Shipping container
+cream|Coffee addition
+crime|Detective's concern
+dance|Do the tango
+diner|All-day breakfast spot
+dream|Sleeper's movie
+drone|Flying camera
+eager|Raring to go
+eagle|Bald bird
+early|Ahead of schedule
+earth|Third rock from the sun
+easel|Painter's stand
+elate|Make very happy
+elder|Respected senior
+elite|Best of the best
+enter|Key on a keyboard
+erase|Undo pencil marks
+evade|Dodge
+event|Calendar entry
+extra|Movie crowd member
+fable|Story with a moral
+fairy|Tooth collector
+feast|Thanksgiving meal
+flame|Candle's top
+flare|Roadside emergency signal
+flute|Champagne glass
+frame|Picture border
+fried|Like most rice and some chicken
+genie|Lamp dweller
+glide|Move like a skater
+grade|Report card letter
+grape|Raisin, once
+grate|Shred, as cheese
+great|"Awesome!"
+greed|Dragon's motivation, perhaps
+green|Go signal
+groan|Response to a pun
+heart|Valentine shape
+honey|Bee's product
+horse|Knight in chess, by looks
+hotel|Place with room service
+house|Real estate listing
+irate|Really, really mad
+label|Can's wrapper
+large|Pizza size
+laser|Cat toy light
+later|"See ya!"
+layer|Wedding cake part
+learn|Pick up a skill
+lemon|Sour fruit
+level|Video game stage
+lever|Slot machine arm
+linen|Summery suit fabric
+liver|Onions' partner
+llama|Spitting animal from the Andes
+loner|Not a people person
+lunar|Of the moon
+manor|Lord's estate
+maple|Pancake syrup source
+medal|Olympian's prize
+melon|Honeydew, for one
+merit|Scout's badge type
+metal|Iron or copper
+miner|Pickaxe swinger
+minor|Not yet an adult
+model|Runway walker
+motel|Roadside sleeping spot
+motor|Boat's engine
+movie|Popcorn accompanier
+nerve|Bundle that sends signals
+nurse|Hospital worker
+ocean|Whale's home
+olive|Martini garnish
+onion|Tear-jerking vegetable
+opera|Big singer's show
+orbit|Satellite's path
+order|"May I take your ___?"
+other|Not this one
+otter|Hand-holding river animal
+paint|Artist's medium
+panel|Comic strip box
+paper|Rock's conqueror
+pasta|Penne or ziti
+pearl|Oyster's treasure
+pedal|Bike part
+petal|"Loves me, loves me not" piece
+phone|Pocket buzzer
+piano|Instrument with 88 keys
+pilot|Cockpit figure
+pizza|Food that comes in slices
+plane|Runway user
+plate|Dishwasher item
+poker|Game with a royal flush
+polar|Kind of bear
+quiet|Library rule
+radar|Storm tracker
+radio|Car dashboard feature
+raise|Good news from the boss
+ranch|Popular veggie dip
+raven|Poe's bird
+relax|Take it easy
+relay|Race with a baton
+rider|Jockey, for one
+rinse|Shampoo bottle instruction
+river|Nile or Amazon
+roast|Sunday dinner, maybe
+robin|Batman's sidekick
+robot|Futuristic helper
+rodeo|Bronco's event
+rover|Mars explorer
+salad|Caesar, for one
+sauce|Spaghetti topper
+scale|Weight watcher
+scare|Say "Boo!" to
+scene|Movie segment
+scone|Teatime treat
+score|Number on a stadium board
+serve|Tennis starter
+shade|Umbrella's offering
+share|Split with a friend
+shark|Jaws, for one
+sheep|Animal counted at night
+shore|Seashell spot
+siren|Ambulance sound
+skate|Do some ollies
+slate|Clean ___ (fresh start)
+sleep|Eight hours, ideally
+slide|Playground feature
+smile|Photographer's request
+snail|Slow garden crawler
+snake|Animal that sheds its skin
+snare|Kind of drum
+solar|Kind of panel on a roof
+space|Astronaut's workplace
+spare|Bowler's second-best result
+spice|Cinnamon or cumin
+spine|Book part with the title
+stage|Place for a play
+stair|Step in a flight
+stale|Like old bread
+stare|Don't blink
+start|Beginning
+steak|Grill master's cut
+steal|Take second base, say
+steam|Kettle output
+steel|Skyscraper material
+stone|Skipped thing at a lake
+store|Mall unit
+storm|Thunder and lightning event
+table|Place to set plates
+teach|Lead a class
+tease|Playfully mock
+tenor|High male singing voice
+theme|Party planner's choice
+tiara|Princess's topper
+tiger|Striped cat
+toast|Wedding speech
+token|Arcade coin
+topaz|November birthstone
+torch|Statue of Liberty's prop
+total|Bottom-line number
+towel|Beach bag item
+trace|Copy with thin paper
+trade|Swap
+trail|Hiker's path
+train|Vehicle on tracks
+treat|Trick's alternative
+trial|Free ___ (subscription lure)
+tulip|Dutch bloom
+uncle|Dad's brother
+under|Beneath
+vegan|Like a cheese-free, meat-free diet
+venom|Snake bite danger
+video|Something that may go viral
+viral|Suddenly all over the internet
+voter|Person with a ballot
+wagon|Red toy with a handle
+waste|Squander
+water|Eight glasses a day, supposedly
+whale|Moby Dick, for one
+yeast|Bread riser
+zebra|Striped safari animal
+ads|Commercial break contents
+ail|Feel under the weather
+alp|Swiss peak
+amp|Guitarist's speaker
+any|"___ questions?"
+app|Phone download
+apt|Fitting
+ark|Noah's boat
+aye|Pirate's yes
+ban|Forbid
+bar|Place for a cocktail
+bay|Body of water in San Francisco
+beg|Ask a dog's way
+bid|Auction offer
+big|Like Texas
+bin|Recycling container
+boa|Feathery scarf
+bow|Gift topper
+box|Moving day need
+boy|Peter Pan, for one
+bra|Lingerie item
+bud|Flower-to-be
+bug|Software problem
+bun|Burger holder
+but|"No ifs, ands or ___s"
+buy|Purchase
+cab|Taxi
+can|Soup container
+cap|Baseball player's topper
+cod|Fish in fish and chips
+con|Pro's opposite
+cow|Milk maker
+cry|Weep
+cue|Pool stick
+cut|Director's shout
+day|24 hours
+did|"I ___ it!"
+dig|Use a shovel
+dim|Turn down, as lights
+dip|Salsa or guacamole
+dot|Lowercase i's topper
+dry|Like the Sahara
+due|Like library books, eventually
+dye|Easter egg colorer
+ebb|Flow's opposite
+fat|Butter is full of it
+fit|In good shape
+fix|Repair
+fly|Unwanted soup visitor
+fog|Low-lying cloud
+for|"What ___?"
+fox|Animal known for being sly
+fur|Coat for a cat
+get|Understand, as a joke
+got|"___ milk?"
+gum|Bubble maker
+gym|Place to lift weights
+had|Possessed
+ham|Eggs' partner
+has|Owns
+hay|Horse's snack
+hem|Pants bottom
+hid|Kept out of sight
+him|Not her
+his|Matching towel word
+hit|Chart-topping song
+hoe|Garden tool
+how|"___ come?"
+hub|Center of a wheel
+hug|Warm embrace
+hut|Simple shelter
+ill|Sick
+inn|Cozy place to stay
+jar|Pickle holder
+jaw|Dentist's concern
+jet|Fast plane
+job|Nine-to-five, for many
+joy|Happiness
+lab|Place for beakers
+law|Bill, eventually
+lay|Produce an egg
+lie|Pinocchio's problem
+lit|Like a candle
+log|Fireplace need
+low|Like a limbo champ
+may|Mother's Day month
+met|Got introduced
+mix|Stir together
+mom|May honoree
+mop|Floor cleaner
+mud|Pig's bath
+mug|Coffee holder
+nap|Afternoon snooze
+nor|Neither's partner
+not|"Why ___?"
+now|"Right this second!"
+nut|Squirrel's snack
+off|Light switch position
+opt|Make a choice
+orb|Glowing sphere
+pay|Settle the bill
+per|Miles ___ gallon
+pig|Oinking animal
+pin|Bowling target
+ply|Toilet paper layer
+pop|Balloon sound
+pro|Not an amateur
+pun|Play on words
+put|Place
+rap|Kendrick Lamar's genre
+ray|Bit of sunshine
+rid|Get ___ of
+rim|Basketball hoop part
+rip|Tear
+rob|Hold up, as a bank
+rod|Fishing need
+rub|Barbecue seasoning
+rum|Pirate's drink
+rye|Reuben bread
+sag|Droop
+sap|Maple syrup source
+say|"You don't ___!"
+see|Use your eyes
+sin|Greed or envy
+sip|Small drink
+sir|Knight's title
+sit|Dog trainer's command
+six|Half a dozen
+sly|Like a fox
+sob|Cry hard
+sod|Instant lawn
+sow|Female pig
+soy|Milk alternative
+spy|James Bond, for one
+sum|Addition answer
+tag|You're it!
+tee|Golf ball holder
+try|Give it a go
+tub|Bath spot
+tug|Pull hard
+was|Used to be
+wax|Candle material
+way|"No ___!"
+web|Spider's creation
+who|Owl's question
+why|Toddler's favorite question
+wig|Fake hair
+wit|Clever humor
+wow|"Amazing!"
+yam|Orange tuber
+you|"I love ___"
+zip|Close a jacket
+zoo|Place to see pandas
+aces|Four of these is a great poker hand
+acts|Does some theater
+adds|Puts in a shopping cart
+ages|A very long time
+aide|Teacher's helper
+aims|Tries to hit a bull's-eye
+akin|Similar (to)
+ales|Brewery offerings
+ants|Colony members
+apes|Chimps and gorillas
+arch|Foot part
+arcs|Curved lines
+arid|Like the desert
+arms|Octopus's eight
+asks|Pops the question
+aura|Mystical glow
+avid|Super enthusiastic
+axes|Lumberjack's tools
+bans|Outlaws
+bars|Jail cell features
+base|First, second or third
+bass|Deep-voiced singer
+bats|Halloween decorations
+bees|Hive workers
+bets|Casino actions
+bias|Unfair leaning
+blew|Made a birthday wish, with "out"
+blue|Sky color
+bold|Like this type of lettering
+bore|Dull person
+born|Brought into the world
+cabs|City rides
+cans|Six-pack contents
+cape|Superman's accessory
+caps|Bottle tops
+cars|Traffic jam makers
+cats|Andrew Lloyd Webber musical
+cede|Give up, as land
+chef|Kitchen boss
+cite|Give credit in an essay
+city|Paris or Tokyo
+clad|Dressed
+clan|Scottish family
+clap|Applaud
+claw|Lobster part
+clay|Potter's need
+clip|Coupon collector's action
+club|Place to dance
+clue|What you're reading now
+coin|Wishing well toss
+cola|Fizzy drink
+cold|Like ice
+come|Dog's command
+cook|Make dinner
+cool|Like the other side of the pillow
+cord|Lamp's connection
+crew|Ship's staff
+crib|Baby's bed
+crop|Trim a photo
+cube|Ice shape
+cure|Doctor's discovery
+cute|Like a puppy
+dame|Helen Mirren's title
+data|Phone plan part
+dawn|Day's beginning
+days|Calendar squares
+dead|Like a phone at 0%
+dens|Bears' homes
+desk|Student's spot
+dial|Old phone part
+dice|Yahtzee need
+dies|Runs out of battery
+dish|Satellite TV need
+dive|Jump into a pool
+dogs|Leash wearers
+dole|Hand (out)
+doll|Barbie, for one
+dots|Ladybug features
+drag|Move a file with a mouse
+draw|Sketch
+dual|Having two parts
+duel|Fight at dawn, in old stories
+dune|Sandy hill
+duty|Obligation
+ears|Corn units
+eats|Chows down
+echo|Canyon comeback
+eggs|Carton contents
+elms|Shady street trees
+emit|Give off
+ends|Finishes
+envy|Feeling that makes you green
+eras|Taylor Swift tour name, with "The"
+etch|Carve into glass
+eyes|Potato features
+fade|Lose color
+fans|Stadium crowd
+fate|Destiny
+feed|Give kibble to
+feel|Touch
+feet|Sock fillers
+file|Computer folder item
+film|Movie
+find|Come across
+fine|Overdue book penalty
+fish|Aquarium swimmers
+fist|Rock, in Rock Paper Scissors
+five|Fingers on a hand
+flag|Red, white and blue thing
+flea|Dog's itchy pest
+flip|Turn a pancake
+flow|Go like a river
+foal|Baby horse
+folk|Bob Dylan's genre
+fold|Quit a poker hand
+food|Fridge contents
+fork|Spaghetti twirler
+four|Wheels on a car
+free|Costing nothing
+game|Chess or checkers
+gems|Treasure chest contents
+girl|Dorothy, for one
+give|Donate
+glad|Happy
+glow|Firefly's light
+glue|Sticky stuff
+grab|Snatch
+gram|Small metric weight
+gray|Elephant's color
+grid|Crossword's framework
+grin|Big smile
+grip|Hold tightly
+halo|Angel's headwear
+hand|Glove filler
+hats|Rack items
+have|Own
+head|Hat's place
+hens|Egg layers
+hill|Jack and Jill's climb
+hint|Bit of help
+hits|Home runs, for example
+host|Party giver
+hour|Sixty minutes
+huge|Gigantic
+ices|Puts frosting on
+icon|Desktop picture
+idol|Object of worship
+inch|Ruler unit
+into|"I'm really ___ you"
+isle|Small piece of land in the sea
+keen|Sharp
+kite|Windy day toy
+lady|Tramp's love
+laid|Produced an egg
+land|What pilots do last
+last|Final
+lava|Volcano output
+lawn|Mower's place
+laze|Lounge around
+lend|Give for a while
+lens|Camera part
+lids|Pot tops
+life|Board game with a spinner, with "The Game of"
+lift|Ski resort ride
+like|Social media thumbs-up
+lips|Kissers
+list|Santa's is checked twice
+live|Happening right now
+load|Laundry unit
+lore|Traditional stories
+lost|In need of a map
+made|Created
+make|Create
+mall|Food court's place
+maps|Atlas contents
+mare|Female horse
+mate|Aussie's buddy
+maze|Corn field attraction
+mice|Cheese lovers, in cartoons
+milk|Cookie's partner
+mind|Brain's product
+mode|Airplane ___
+mood|Kind of ring or swing
+move|Chess turn
+mule|Stubborn animal
+nail|Hammer's target
+navy|Dark blue
+need|Must have
+news|Paper's contents
+nice|On Santa's good list
+node|Network point
+noon|When both clock hands point up
+oars|Rowers' needs
+oath|Sworn promise
+oats|Granola ingredient
+obey|Do as told
+odds|Bettor's concern
+odor|Skunk's defense
+ogre|Shrek, for one
+oils|Olive and canola
+omit|Leave out
+ones|Tip jar bills
+opal|Iridescent gem
+oral|Like a dentist's exam
+ours|Not theirs
+owed|Had a debt
+owes|Has to pay back
+owls|Night fliers
+pack|Get ready for a trip
+paid|Picked up the check
+pair|Two of a kind
+pans|Kitchen hangers
+part|Hair line
+pass|Throw a football
+pave|Cover with asphalt
+paws|Dog's feet
+peas|Green side dish
+peel|Banana's skin
+pets|Cats and dogs
+pier|Fishing spot
+pies|Bakery buys
+pile|Raked leaves formation
+pink|Flamingo's color
+pits|Cherry stones
+play|Hamlet, for one
+plea|Guilty or not guilty
+plow|Snow mover
+plus|Addition symbol
+poet|Emily Dickinson, for one
+pond|Duck's place
+pool|Lifeguard's workplace
+pose|Yoga position
+pots|Plant holders
+pour|Serve lemonade
+puma|Mountain lion
+pure|100%
+rage|Extreme anger
+raid|Late-night fridge visit
+rail|Train track part
+rake|Fall lawn tool
+rams|Los Angeles football team
+rang|Used the doorbell
+rank|Captain or major
+rats|"Darn it!"
+rays|Tampa Bay baseball team
+reed|Clarinet part
+reef|Snorkeler's sight
+rely|Depend (on)
+ripe|Ready to eat, as a banana
+rise|Get out of bed
+risk|Board game of world conquest
+rode|Took the bus
+root|Carrot, for one
+rude|Not polite
+rule|"No running," at a pool
+rust|Old car problem
+saga|Star Wars, for one
+sage|Turkey stuffing herb
+said|Spoke
+sane|Of sound mind
+seas|There are seven, it's said
+seem|Appear to be
+seen|Caught by the eye
+sees|Spots
+semi|Big highway truck
+sent|Like mail with a stamp
+sets|Gym routine units
+shed|Backyard tool spot
+ship|Titanic, for one
+shop|Browse at a mall
+show|Broadway production
+side|Fries or coleslaw
+sign|Taurus or Virgo
+silo|Farm tower
+sine|Trig function
+sink|Place for dirty dishes
+size|Small or medium
+skin|Sunscreen's place
+skip|Go to the next song
+slim|Thin
+slow|Like a sloth
+snow|January blanket
+soda|Vending machine choice
+sofa|Living room seat
+soil|Potting need
+sons|Male children
+soon|"In just a bit"
+sort|Do laundry before washing
+soul|Aretha Franklin's genre
+soup|Food in a bread bowl
+sour|Like lemons
+spin|What a top does
+spot|Dalmatian feature
+stay|Dog trainer's word
+stir|Use a spoon
+suit|Hearts or spades
+sure|"No problem!"
+swam|Did laps
+swan|Graceful white bird
+taco|Tuesday food
+tail|Wagger
+talk|Have a conversation
+tall|Like a giraffe
+taps|Beer hall features
+task|To-do list item
+teas|Oolong and chamomile
+tend|Look after a garden
+tens|Highest judges' scores
+term|School year part
+than|More ___ ever
+that|"What's ___?"
+them|Us versus ___
+then|"What happened ___?"
+they|Those people
+thin|Like crackers
+this|"Get a load of ___!"
+tidy|Neat
+ties|Even scores
+tile|Scrabble piece
+tiny|Very small
+tips|Waiter's extras
+toad|Warty hopper
+toes|This little piggy's place
+told|Spilled the secret
+toll|Bridge fee
+took|Grabbed
+tool|Hammer or wrench
+tour|Band's trip
+town|Mayor's place
+toys|Elves' creations
+tray|Cafeteria carrier
+trek|Star ___
+trio|Alvin and the Chipmunks, for one
+trip|Vacation
+true|Quiz answer that's not false
+tuna|Sandwich fish
+tune|Whistler's output
+turn|Go left or right
+type|Use a keyboard
+ugly|Kind of duckling
+undo|Control-Z
+unit|Inch or ounce
+used|Secondhand
+user|Kind of name for a login
+vans|Movers' vehicles
+vary|Change things up
+vast|Like the ocean
+veil|Bride's wear
+vein|Blood carrier
+very|Extremely
+view|Penthouse perk
+visa|Traveler's document
+vote|Do your civic duty
+wade|Walk in shallow water
+wake|Stop sleeping
+walk|Use a crosswalk
+wall|Place to hang a picture
+want|Wish for
+warm|Like fresh cookies
+wars|Star ___
+wash|Laundry machine cycle
+well|Place to toss a wish
+went|Departed
+were|"We ___ on a break!"
+wide|Like 80s ties
+wild|Untamed
+wind|Kite's need
+wing|Buffalo order
+wins|Gets the trophy
+wish|Birthday candle activity
+wood|Pinocchio's material
+wool|Sheep's coat
+word|What you write in a crossword
+wore|Had on
+worm|Early bird's prize
+yarn|Knitter's need
+abide|Tolerate
+about|Approximately
+above|Higher than
+acorn|Squirrel's stash
+acres|Farm units
+adapt|Adjust to change
+admit|Fess up
+adopt|Bring home from the shelter
+adult|One over 18
+after|Before's opposite
+again|"One more time!"
+agile|Like a gymnast
+agree|See eye to eye
+ahead|In the lead
+aisle|Window's alternative on a plane
+alike|Similar
+alive|Living
+allow|Give permission
+aloft|Up in the air
+along|"Come ___!"
+aloud|How bedtime stories are read
+amaze|Blow away
+angle|Protractor's measurement
+angry|Seeing red
+apart|Not together
+arrow|Archer's need
+atone|Make up for a mistake
+aunts|Family reunion attendees
+awake|Not sleeping
+aware|In the know
+basil|Pesto herb
+beads|Mardi Gras souvenirs
+beans|Chili ingredient
+bears|Chicago football team
+bored|In need of something to do
+brake|Left pedal
+broil|Oven setting
+broom|Witch's ride
+cakes|Bakery display
+canal|Venice waterway
+cards|Go Fish need
+caves|Spelunkers' spots
+charm|Bracelet hanger
+cheat|Peek at the answers
+chili|Cook-off entry
+chore|Taking out the trash, for one
+claim|Lost luggage form
+climb|Go up a mountain
+clown|Circus performer
+coats|Closet hangers
+codes|Spies' secrets
+coins|Piggy bank contents
+crash|Loud cymbal sound
+crazy|Bonkers
+cross|Go to the other side of the street
+crowd|Stadium's contents
+dairy|Milk and cheese category
+dares|Truth's alternatives
+dates|Sweet fruits from a palm
+delay|Airport annoyance
+diary|Place for secrets
+doors|Advent calendar features
+eaten|Consumed
+edges|Easiest puzzle pieces to find
+eight|Number of planets
+enjoy|"Bon appetit!"
+erode|Wear away
+error|404, for one
+essay|College application part
+fears|Heights and spiders, for some
+fever|Thermometer's finding
+field|Football setting
+first|Gold medal position
+flood|Result of too much rain
+floor|Elevator stop
+flour|Baker's need
+fruit|Apple or banana
+gates|Airport numbered spots
+ghost|Halloween spook
+giant|Beanstalk dweller
+glass|Window material
+goats|Farm animals with beards
+grain|Rice or wheat
+grass|Lawn cover
+hairs|Brush leftovers
+hello|Phone greeting
+horns|Bull's pair
+hours|Day's 24
+igloo|Snow block home
+image|JPEG, for one
+index|Back of a textbook
+inlet|Narrow bay
+ideal|Perfect
+ideas|Brainstorm results
+inner|Kind of peace
+irons|Golf clubs
+islet|Tiny land in the sea
+items|Express lane limit
+juice|OJ, for one
+kayak|Paddler's palindrome
+ladle|Soup server
+lakes|Michigan and Erie
+lapel|Suit jacket part
+laugh|Comedian's goal
+leash|Dog walker's need
+leave|Head out
+light|Lamp's output
+lined|Like notebook paper
+lines|Actor's memorized parts
+lions|Pride members
+lists|To-do and wish
+local|Like a neighborhood bar
+lucky|Like a four-leaf clover
+lunch|Noon meal
+magic|Rabbit-in-a-hat skill
+major|College choice
+mango|Tropical smoothie fruit
+march|Month that comes in like a lion
+match|Tennis event
+media|Social ___
+meter|Taxi's fare counter
+money|Wallet contents
+moose|Antlered Canadian icon
+mouse|Clicker on a desk
+mouth|Dentist's workplace
+music|Spotify offering
+names|Phone contacts list
+naval|Of ships at sea
+needs|Requires
+never|Not once
+night|Time for stars
+noise|Racket
+north|Compass direction
+notes|Musician's reading
+novel|Long work of fiction
+oasis|Desert's watering hole
+ovens|Bakery needs
+panda|Bamboo eater
+party|Birthday bash
+patio|Grill's place
+peace|War's opposite
+peach|Georgia fruit
+pines|Trees with cones
+place|First, second or third
+plant|Succulent, for one
+poems|Sonnets and haikus
+point|Pencil's end
+pride|Group of lions
+pulse|Doctor's wrist check
+queen|Most powerful chess piece
+quick|Speedy
+react|Send a heart to a text
+ready|"Set, go!" preceder
+rebel|James Dean without a cause
+reign|Rule like a queen
+renew|Keep a library book longer
+reset|Router button
+rides|Amusement park attractions
+right|Not left
+roads|Map lines
+rooms|Hotel's supply
+roses|Dozen in a bouquet
+rotor|Helicopter part
+round|Like a pizza
+royal|Like kings and queens
+ruler|Twelve-inch stick
+sails|Sloop's features
+salsa|Chip dip
+sandy|Like a beach towel
+satin|Shiny fabric
+seats|Theater rows
+sedan|Four-door car
+seeds|Packet for a gardener
+sense|Smell or touch
+seven|Days in a week
+shape|Circle or square
+sharp|Like a chef's knife
+shell|Turtle's home
+shine|What stars do
+shirt|Tee, for one
+shoes|Sneakers and sandals
+short|Not tall
+silly|Goofy
+since|"Ever ___ I was a kid..."
+slice|Pizza piece
+small|Shirt size
+smart|Kind of phone
+smell|Skunk's calling card
+smoke|Fire's sign
+sneak|Move like a ninja
+sound|Bark or meow
+south|Penguin's direction
+spoon|Cereal need
+sport|Soccer or hockey
+stack|Pancakes' arrangement
+stand|Place to sell lemonade
+stars|Night sky sights
+state|Ohio or Utah
+steep|Hard to climb
+stems|Rose parts with thorns
+stick|Fetch need
+still|Not moving
+stove|Kettle's spot
+straw|Milkshake need
+stray|Homeless dog
+sugar|Sweetener
+sunny|Good beach weather
+super|"Terrific!"
+sweet|Like candy
+swing|Playground seat
+tales|Stories
+taste|What the tongue does
+taxes|They're as certain as death
+tears|Crybaby's output
+teeth|Smile's contents
+tempo|Music's speed
+tense|Past or present
+tents|Campground sights
+tests|Final exams
+there|"Are we ___ yet?"
+these|"___ boots are made for walkin'"
+thorn|Rose's defense
+three|Little Pigs count
+throw|Toss
+times|Multiplication word
+tired|Ready for bed
+tires|Car's four
+title|Book cover feature
+tooth|Dentist's concern
+topic|Discussion subject
+tower|Rapunzel's place
+trees|Forest members
+trick|Magician's act
+truck|Monster vehicle
+truth|"Nothing but the ___"
+tuner|Guitarist's gadget
+twice|Two times
+twins|Matching siblings
+unite|Come together
+until|"___ next time!"
+upset|Bothered
+urban|Of the city
+usual|A regular's order, with "the"
+value|Worth
+verse|Song part before the chorus
+visit|Go see Grandma
+vital|Absolutely necessary
+voice|Singer's instrument
+watch|Wrist wear
+weary|Exhausted
+wheat|Bread grain
+wheel|Unicycle's one
+white|Snow's color
+witch|Broom rider
+woman|Rosie the Riveter, for one
+world|Globe's subject
+write|Use a pen
+young|Like kittens
