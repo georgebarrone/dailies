@@ -32,3 +32,10 @@ Shared CSS: variables `--bg --fg --mut --line --strong --card --key --g --y --n 
 Must work at 375x667 with no page scrolling during play, by touch, mouse and keyboard. Buttons are
 at least 40px, have accessible names, and state is never shown by colour alone where avoidable.
 Puzzle data is base64 of JSON per entry, so answers aren't readable at a glance.
+
+# Keeping puzzles coming
+
+`scripts/extend.mjs` runs with the daily update. When a game has under 60 days left it adds a batch
+to the end of `data/<id>.json`. Past entries must never move: saved games are matched by position.
+So don't rerun a `make-*.mjs` script by hand once the site is live, since that rebuilds from day one.
+Daily Movie has 120 hand-written films first; later ones come from Wikidata (CC0) facts.

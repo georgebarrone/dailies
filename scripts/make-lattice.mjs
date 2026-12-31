@@ -7,7 +7,7 @@ const root = new URL('../', import.meta.url);
 const words = [...new Set(readFileSync(new URL('scripts/clues.txt', root), 'utf8')
   .split(/\r?\n/).map(l => l.split('|')[0].trim()).filter(w => /^[a-z]{5}$/.test(w)))];
 
-let seed = 0x1a77ce;
+let seed = +process.env.SEED || 0x1a77ce;
 const rand = () => { // mulberry32
   let t = seed = (seed + 0x6d2b79f5) | 0;
   t = Math.imul(t ^ (t >>> 15), t | 1);
@@ -134,6 +134,6 @@ while (puzzles.length < COUNT) {
   puzzles.push(Buffer.from(JSON.stringify({ s, p })).toString('base64'));
 }
 
-writeFileSync(new URL('data/lattice.json', root), JSON.stringify(puzzles) + '\n');
+writeFileSync(process.env.OUT || new URL('../data/lattice.json', import.meta.url), JSON.stringify(puzzles) + '\n');
 const counts = [...uses.values()], used = counts.filter(Boolean);
 console.log(`${puzzles.length} puzzles, ${used.length}/${words.length} words used, ${Math.min(...used)}-${Math.max(...used)} times each`);

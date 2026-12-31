@@ -30,7 +30,7 @@ function solve(b) {
   return [...found].sort();
 }
 
-let seed = 0x5275;
+let seed = +process.env.SEED || 0x5275;
 const rnd = () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 2 ** 32; };
 
 // Roughly English letter frequencies, in tenths.
@@ -69,5 +69,5 @@ while (out.length < COUNT) {
   out.push(Buffer.from(JSON.stringify({ b, w })).toString('base64'));
 }
 const json = JSON.stringify(out);
-writeFileSync(new URL('../data/rush.json', import.meta.url), json);
+writeFileSync(process.env.OUT || new URL('../data/rush.json', import.meta.url), json);
 console.log(`${out.length} boards from ${tries} deals, ${Math.round(words / COUNT)} words on average, ${(json.length / 1024).toFixed(0)} KB`);

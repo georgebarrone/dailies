@@ -6,7 +6,7 @@ const COUNT = 365;
 // Day 0 is Tuesday 2026-12-01: Monday is gentlest, the weekend has the fewest givens.
 const GIVENS = [14, 13, 13, 13, 12, 12, 15]; // Tue .. Mon
 
-let seed = 0x5d0c0;
+let seed = +process.env.SEED || 0x5d0c0;
 const rand = () => { // mulberry32
   seed = (seed + 0x6d2b79f5) | 0;
   let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
@@ -65,7 +65,7 @@ function make(target) {
 
 const seen = new Set(), out = [];
 while (out.length < COUNT) {
-  const { puzzle, solution } = make(GIVENS[out.length % 7]);
+  const { puzzle, solution } = make(GIVENS[(out.length + (+process.env.START || 0)) % 7]);
   const p = puzzle.join(''), s = solution.join('');
   if (seen.has(p)) continue;
   if (countSolutions([...puzzle]) !== 1) throw new Error('Not unique: ' + p);
@@ -73,5 +73,5 @@ while (out.length < COUNT) {
   out.push(Buffer.from(JSON.stringify({ p, s })).toString('base64'));
 }
 mkdirSync(new URL('../data/', import.meta.url), { recursive: true });
-writeFileSync(new URL('../data/sudoku.json', import.meta.url), JSON.stringify(out) + '\n');
+writeFileSync(process.env.OUT || new URL('../data/sudoku.json', import.meta.url), JSON.stringify(out) + '\n');
 console.log(`Wrote ${out.length} puzzles`);

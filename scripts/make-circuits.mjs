@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const COUNT = 120, W = 3, MAXLEN = 11;
-let seed = 20261230;
+let seed = +process.env.SEED || 20261230;
 const rand = () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
@@ -145,5 +145,5 @@ for (let tries = 0; puzzles.length < COUNT && tries < 1500000; tries++) {
   puzzles.push({ w: L.w, h: L.h, c, e: L.edges, ...(Object.keys(alt).length && { alt }) });
 }
 
-writeFileSync(new URL('../data/circuits.json', import.meta.url), JSON.stringify(puzzles.map(p => Buffer.from(JSON.stringify(p)).toString('base64'))) + '\n');
+writeFileSync(process.env.OUT || new URL('../data/circuits.json', import.meta.url), JSON.stringify(puzzles.map(p => Buffer.from(JSON.stringify(p)).toString('base64'))) + '\n');
 console.log(`${puzzles.length} puzzles, ${shapes.size} layouts, ${uses.size} different answers`);

@@ -27,12 +27,16 @@ jobs:
       - name: Fetch Wordle answers
         run: node scripts/update-wordle.mjs
         continue-on-error: true
-      - name: Save new answers
+      - name: Add more puzzles when a game runs low
+        run: node scripts/extend.mjs
+        continue-on-error: true
+        timeout-minutes: 25
+      - name: Save new answers and puzzles
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/wordle.json
-          git diff --cached --quiet || (git commit -m "Update daily Wordle" && git pull --rebase && git push)
+          git add data
+          git diff --cached --quiet || (git commit -m "Update daily puzzles" && git pull --rebase && git push)
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
