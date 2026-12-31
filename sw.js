@@ -1,5 +1,6 @@
 // Network first, so new puzzles and fixes show up right away; the saved copy is for playing offline.
-const C = 'dailies-v1', FILES = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'data/wordle.json', 'data/words.json', 'data/minis.json', 'data/practice.json'];
+const C = 'dailies-v2', FILES = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'data/wordle.json', 'data/words.json', 'data/minis.json', 'data/practice.json',
+  ...['sudoku', 'lattice', 'circuits', 'rush', 'movie'].flatMap(g => [`games/${g}.js`, `games/${g}.css`, `data/${g}.json`])];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(FILES))); });
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {

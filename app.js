@@ -9,7 +9,7 @@ const clock = t => `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`;
 
 // ---------- saved state ----------
 const KEY = 'dailies-v1';
-let db = { set: { theme: 'auto', hard: false }, w: {}, m: {} };
+let db = { set: { theme: 'auto', hard: false }, w: {}, m: {}, x: {} };
 try { const s = JSON.parse(localStorage.getItem(KEY)); if (s) db = { ...db, ...s, set: { ...db.set, ...s.set } }; } catch {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(db)); } catch { toast("Couldn't save progress on this device"); } };
 const darkQ = matchMedia('(prefers-color-scheme: dark)');
@@ -22,6 +22,38 @@ async function load() {
   const get = async f => { const r = await fetch(`data/${f}.json`, { cache: 'no-cache' }); if (!r.ok) throw new Error(f); return r.json(); };
   const [w, words, m, p] = await Promise.all(['wordle', 'words', 'minis', 'practice'].map(get));
   D = { w, words: new Set(words), m, p }; loadedOn = today();
+}
+
+// ---------- extra games ----------
+// Each file in games/ exports one game (see games/README.md). A game that fails to load is
+// left off the home screen, so it can never take the others down with it.
+const EXTRA = ['sudoku', 'lattice', 'circuits', 'rush', 'movie'];
+let games = [];
+async function loadGames() {
+  const got = await Promise.allSettled(EXTRA.map(id => import(`./games/${id}.js`)));
+  games = got.filter(g => g.status === 'fulfilled').map(g => g.value.default);
+  got.forEach((g, i) => { if (g.status === 'rejected') console.warn('Game not loaded:', EXTRA[i], g.reason); });
+  for (const g of games) if (!$(`link[data-g=${g.id}]`)) { const l = el('link', { rel: 'stylesheet', href: `games/${g.id}.css` }); l.dataset.g = g.id; document.head.append(l); }
+}
+const rec = id => id === 'w' ? db.w : id === 'm' ? db.m : (db.x[id] ||= {});
+const files = {};
+function extraGame(G, date) {
+  if (date < MINI_START || date > today()) return missing('That puzzle isn’t available', 'Pick another day from the archive.');
+  const cleanups = [], store = rec(G.id), saved = store[date] ? structuredClone(store[date]) : null;
+  let alive = true;
+  cleanup = () => { alive = false; cleanups.forEach(f => f()); };
+  const ctx = {
+    view, el, btn, toast, modal, share, clock, date, saved, isToday: date === today(), label: date === today() ? 'Today' : nice(date),
+    index: dayNo(date) - dayNo(MINI_START), closeModal: () => dlg.close(), alive: () => alive,
+    json: f => files[f] ||= fetch(`data/${f}.json`, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(f); return r.json(); }).catch(e => { delete files[f]; throw e; }),
+    save: st => { store[date] = structuredClone(st); save(); },
+    finish: (st, won) => { st.done = true; st.won = won; st.onDay = date === today(); store[date] = structuredClone(st); save(); },
+    onKey: f => { if (alive) { onKey = f; onKey.digits = true; } }, onCleanup: f => cleanups.push(f),
+    timer: (st, node) => { st.t ||= 0; node.textContent = clock(st.t); const iv = setInterval(() => { if (st.done) return clearInterval(iv); if (document.hidden || dlg.open) return; st.t++; node.textContent = clock(st.t); if (st.t % 5 === 0) ctx.save(st); }, 1000); cleanups.push(() => { clearInterval(iv); if (!st.done) ctx.save(st); }); },
+    endButtons: text => [btn('Share', () => share(text), 'btn main'), btn('Stats', () => stats(G.id)), btn('Past puzzles', () => go('#/archive/' + G.id))],
+  };
+  view.replaceChildren(el('div', { className: 'veil' }, el('p', { textContent: 'Loading…' })));
+  Promise.resolve().then(() => G.play(ctx)).catch(e => { console.error(e); if (alive) missing('Couldn’t load this puzzle', 'Check your connection and try again.'); });
 }
 
 // ---------- helpers ----------
@@ -38,12 +70,13 @@ let onKey = null, cleanup = null;
 // Closing a dialog hands focus back to the button that opened it, which would swallow Enter.
 dlg.addEventListener('close', () => document.activeElement?.blur());
 document.addEventListener('keydown', e => {
+  if (e.target.closest?.('input, select, textarea')) return;
   if (dlg.open || !onKey || e.ctrlKey || e.metaKey || e.altKey) return;
   const k = e.key;
   if (/^[a-z]$/i.test(k)) document.activeElement?.blur();
   // Let a focused toolbar button keep its own Enter and Space.
   if ((k === 'Enter' || k === ' ') && document.activeElement?.closest('header, .btn, .ic, .clues, .tx')) return;
-  if (/^[a-z]$/i.test(k) || ['Enter', 'Backspace', 'ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Tab', ' '].includes(k)) {
+  if (/^[a-z]$/i.test(k) || (onKey.digits && /^[0-9]$/.test(k)) || ['Enter', 'Backspace', 'ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Tab', ' '].includes(k)) {
     if (onKey(k.length === 1 ? k.toLowerCase() : k, e.shiftKey) !== false) e.preventDefault();
   }
 });
@@ -241,9 +274,14 @@ function stats(kind = 'w') {
   const W = [el('h3', { textContent: 'Daily Word' }), nums([[wg.length, 'Played'], [wg.length ? Math.round(won.length / wg.length * 100) + '%' : '–', 'Won'], [s.cur, 'Streak'], [s.best, 'Best streak']]),
     el('h3', { textContent: 'Guesses' }), ...dist.map((c, i) => { const b = el('div', { textContent: c }); b.style.width = c / mx * 100 + '%'; if (last?.won && last.g.length === i + 1) b.className = 'g'; return el('div', { className: 'bar' }, el('span', { textContent: i + 1 }), b); })];
   const M = [el('h3', { textContent: 'Daily Mini' }), nums([[mg.length, 'Finished'], [clean.length ? clock(Math.min(...clean.map(g => g.t))) : '–', 'Best time'], [clean.length ? clock(Math.round(clean.reduce((t, g) => t + g.t, 0) / clean.length)) : '–', 'Average'], [ms.cur, 'Streak']])];
-  modal(el('h2', { textContent: 'Your stats' }), ...(kind === 'm' ? [...M, ...W] : [...W, ...M]), el('p', { className: 'sub', textContent: 'Only puzzles finished on their own day count.' }));
+  const X = games.map(G => {
+    const g = Object.values(rec(G.id)).filter(x => x.done && x.onDay), z = streaks(rec(G.id), x => x.won);
+    return [G.id, [el('h3', { textContent: G.name }), nums([[g.length, 'Played'], [g.length ? Math.round(g.filter(x => x.won).length / g.length * 100) + '%' : '–', 'Won'], [z.cur, 'Streak'], [(g.length && G.best?.(g)) || '–', G.bestLabel || 'Best']])]];
+  });
+  const all = [['w', W], ['m', M], ...X].sort((a, b) => (b[0] === kind) - (a[0] === kind)).flatMap(a => a[1]);
+  modal(el('h2', { textContent: 'Your stats' }), ...all, el('p', { className: 'sub', textContent: 'Only puzzles finished on their own day count.' }));
 }
-$('#bStats').onclick = () => stats(location.hash.includes('/m') ? 'm' : 'w');
+$('#bStats').onclick = () => stats(location.hash.split('/').find(p => p === 'm' || games.some(g => g.id === p)) || 'w');
 $('#bSet').onclick = () => {
   const hard = el('input', { type: 'checkbox', checked: db.set.hard, onchange: () => {
     const g = location.hash.startsWith('#/w') || location.hash === '#/practice' ? wordState : null;
@@ -260,14 +298,19 @@ const ART = {
   m: '<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="6" fill="#3f87c6"/><g fill="#fff"><path d="M23 4h18v18H23zM4 23h18v18H4zM23 23h18v18H23zM42 23h18v18H42zM23 42h18v18H23z"/></g></svg>' };
 function home() {
   const t = today(), w = db.w[t], m = db.m[t];
-  const card = (k, name, sub, h) => { const c = el('button', { className: 'card', onclick: () => go(h) }); c.innerHTML = ART[k]; c.append(el('b', { textContent: name }), el('span', { textContent: sub })); return c; };
+  const card = (id, art, name, sub) => {
+    const c = el('button', { className: 'card', onclick: () => go(`#/${id}/${t}`) }); c.innerHTML = art; c.append(el('b', { textContent: name }), el('span', { textContent: sub }));
+    const past = el('button', { className: 'past', textContent: 'Past', onclick: () => go('#/archive/' + id) }); past.setAttribute('aria-label', `Past puzzles: ${name}`);
+    return el('div', { className: 'item' }, c, past);
+  };
   view.replaceChildren(el('div', { className: 'home' }, el('p', { className: 'date', textContent: nice(t) }),
-    card('w', 'Daily Word', w?.done ? (w.won ? `Solved in ${w.g.length}` : 'Better luck tomorrow') : w ? `${w.g.length} of 6 guesses used` : 'Six tries, five letters', '#/w/' + t),
-    card('m', 'Daily Mini', m?.done ? `Finished in ${clock(m.t)}` : m ? `Paused at ${clock(m.t)}` : 'A quick 5×5 crossword', '#/m/' + t),
-    el('div', { className: 'links' }, btn('Past words', () => go('#/archive/w')), btn('Past minis', () => go('#/archive/m')), btn('Practice words', () => go('#/practice')), btn('Stats', () => stats()))));
+    card('w', ART.w, 'Daily Word', w?.done ? (w.won ? `Solved in ${w.g.length}` : 'Better luck tomorrow') : w ? `${w.g.length} of 6 guesses used` : 'Six tries, five letters'),
+    card('m', ART.m, 'Daily Mini', m?.done ? `Finished in ${clock(m.t)}` : m ? `Paused at ${clock(m.t)}` : 'A quick 5×5 crossword'),
+    ...games.map(G => { const st = rec(G.id)[t]; return card(G.id, G.art, G.name, st?.done ? G.summary(st, clock) : st ? 'In progress' : G.tagline); }),
+    el('div', { className: 'links' }, btn('Practice words', () => go('#/practice')), btn('Stats', () => stats()))));
 }
 function archive(kind) {
-  const first = kind === 'w' ? Object.keys(D.w)[0] : MINI_START, last = today(), rec = db[kind];
+  const first = kind === 'w' ? Object.keys(D.w)[0] : MINI_START, last = today(), log = rec(kind);
   let [y, mo] = last.split('-').map(Number);
   const draw = () => {
     const ym = `${y}-${String(mo).padStart(2, '0')}`, lead = new Date(y, mo - 1, 1).getDay(), cnt = new Date(y, mo, 0).getDate();
@@ -275,11 +318,11 @@ function archive(kind) {
     const p = btn('‹', move(-1), 'ic'), nx = btn('›', move(1), 'ic'); p.setAttribute('aria-label', 'Previous month'); nx.setAttribute('aria-label', 'Next month');
     p.style.visibility = ym > first.slice(0, 7) ? '' : 'hidden'; nx.style.visibility = ym < last.slice(0, 7) ? '' : 'hidden';
     const days = el('div', { className: 'days' }, ...['S', 'M', 'T', 'W', 'T', 'F', 'S'].map(x => el('span', { textContent: x })), ...Array.from({ length: lead }, () => el('i')));
-    for (let d = 1; d <= cnt; d++) { const ds = `${ym}-${String(d).padStart(2, '0')}`, g = rec[ds], ok = ds >= first && ds <= last && (kind === 'm' || D.w[ds]);
-      const st = !g ? '' : !g.done ? ' part' : kind === 'w' && !g.won ? ' lost' : ' won';
+    for (let d = 1; d <= cnt; d++) { const ds = `${ym}-${String(d).padStart(2, '0')}`, g = log[ds], ok = ds >= first && ds <= last && (kind !== 'w' || D.w[ds]);
+      const st = !g ? '' : !g.done ? ' part' : kind !== 'm' && !g.won ? ' lost' : ' won';
       const b = el('button', { className: 'day' + st + (ds === last ? ' now' : ''), textContent: d, disabled: !ok, onclick: () => go(`#/${kind}/${ds}`) }); b.setAttribute('aria-label', nice(ds) + ({ ' part': ', in progress', ' lost': ', not solved', ' won': ', solved' }[st] || '')); days.append(b); }
     const lg = (c, t) => { const i = el('i'); i.style.background = `var(--${c})`; return el('span', {}, i, t); };
-    view.replaceChildren(el('div', { className: 'cal' }, el('div', { className: 'calh' }, p, el('b', { textContent: new Date(y, mo - 1, 1).toLocaleDateString(undefined, { month: 'long', year: 'numeric' }) }), nx), days, el('div', { className: 'key' }, lg('g', 'Solved'), lg('y', 'Started'), ...(kind === 'w' ? [lg('n', 'Missed')] : []))));
+    view.replaceChildren(el('div', { className: 'cal' }, el('div', { className: 'calh' }, p, el('b', { textContent: new Date(y, mo - 1, 1).toLocaleDateString(undefined, { month: 'long', year: 'numeric' }) }), nx), days, el('div', { className: 'key' }, lg('g', 'Solved'), lg('y', 'Started'), ...(kind !== 'm' ? [lg('n', 'Missed')] : []))));
   }; draw();
 }
 function missing(h, p) { view.replaceChildren(el('div', { className: 'veil' }, el('h2', { textContent: h }), el('p', { textContent: p }), btn('Try again', () => boot(), 'btn main'))); }
@@ -288,12 +331,13 @@ function route() {
   cleanup?.(); cleanup = onKey = wordState = null; shownDay = today();
   const [, a, b] = location.hash.split('/'); const isDate = /^\d{4}-\d\d-\d\d$/.test(b || '');
   $('#back').style.visibility = a ? '' : 'hidden';
-  $('#title').textContent = { w: 'Daily Word', practice: 'Practice', m: 'Daily Mini', archive: b === 'm' ? 'Past minis' : 'Past words' }[a] || 'Dailies';
-  if (a === 'w' && isDate) wordGame(b); else if (a === 'm' && isDate) miniGame(b); else if (a === 'practice') wordGame(); else if (a === 'archive') archive(b === 'm' ? 'm' : 'w'); else home();
+  const G = games.find(g => g.id === a), AG = games.find(g => g.id === b);
+  $('#title').textContent = G ? G.name : { w: 'Daily Word', practice: 'Practice', m: 'Daily Mini', archive: AG ? 'Past: ' + AG.name : b === 'm' ? 'Past minis' : 'Past words' }[a] || 'Dailies';
+  if (a === 'w' && isDate) wordGame(b); else if (a === 'm' && isDate) miniGame(b); else if (a === 'practice') wordGame(); else if (a === 'archive') archive(b === 'm' || AG ? b : 'w'); else if (G && isDate) extraGame(G, b); else home();
 }
 $('#back').onclick = () => go('#/');
 addEventListener('hashchange', () => { if (D.w) route(); });
-async function boot() { try { await load(); route(); } catch { missing('Couldn’t load the puzzles', 'Check your connection and try again.'); } }
+async function boot() { try { await Promise.all([load(), loadGames()]); route(); } catch { missing('Couldn’t load the puzzles', 'Check your connection and try again.'); } }
 // A home-screen app can stay open for days, so refresh when it comes back on a new date.
 document.addEventListener('visibilitychange', async () => {
   if (document.hidden) return;

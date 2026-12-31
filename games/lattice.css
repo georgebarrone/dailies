@@ -1,0 +1,18 @@
+.g-lattice{flex:1;min-height:0;width:100%;max-width:520px;display:flex;flex-direction:column;align-items:center}
+.g-lattice .status{margin:10px 0 0;font-weight:600;text-align:center;flex:none}
+.g-lattice .board{container-type:size}
+.g-lattice .lat{--s:min(68px,calc((100cqw - 20px)/5),calc((100cqh - 20px)/5));display:grid;grid-template-columns:repeat(5,var(--s));grid-auto-rows:var(--s);gap:5px}
+.g-lattice .t{position:relative;padding:0;border-radius:6px;touch-action:none;cursor:grab}
+.g-lattice .t[aria-disabled=true]{cursor:default}
+/* Yellow has a dashed inner ring, so it differs from green and grey without colour. */
+.g-lattice .t.y::after{content:"";position:absolute;inset:3px;border:2px dashed #fff;border-radius:4px;pointer-events:none}
+.g-lattice .t.g::before{content:"✓";position:absolute;top:2px;right:4px;font-size:calc(var(--s)*.2)}
+.g-lattice .t.ans{border-color:var(--strong)}
+.g-lattice .t.sel{outline:4px solid var(--fg);outline-offset:0;transform:scale(.92)}
+.g-lattice .t:focus-visible{outline:4px solid #3b82f6;outline-offset:1px}
+.g-lattice .t.over{outline:4px solid var(--sel);outline-offset:0}
+.g-lattice .t.drag{z-index:3;cursor:grabbing;pointer-events:none;opacity:.92;box-shadow:0 8px 20px #0006}
+.g-lattice .end{flex:none;text-align:center}
+.g-lattice .stars{margin:0;font-size:30px;letter-spacing:4px;line-height:1.2}
+.g-lattice .stars:empty{display:none}
+@media(prefers-reduced-motion:reduce){.g-lattice .t{animation:none;transition:none}}

@@ -1,0 +1,1075 @@
+# Daily Movie source. Each film: "@ Title | Year | alternate; alternate", then six clues, vague to obvious.
+# After "== TITLES", extra autocomplete-only films, one year per line: "1999: Title; Title".
+# Rebuild with: node scripts/make-movie.mjs
+
+@ Jaws | 1975
+A seaside town's busiest weekend is threatened by something nobody can see coming.
+A police chief who dislikes the water joins a scientist and a grizzled fisherman to hunt a man-eating great white.
+A 1970s thriller set on a New England resort island around the Fourth of July.
+Steven Spielberg directed it, and John Williams won an Oscar for its two-note menace.
+The three men at sea are played by Roy Scheider, Richard Dreyfuss and Robert Shaw.
+Chief Brody and Quint face the shark off Amity Island aboard the Orca.
+
+@ One Flew Over the Cuckoo's Nest | 1975
+A new arrival decides the rules where he has landed are made to be broken.
+A convict who gets himself sent to a psychiatric hospital stirs up the patients against a controlling head nurse.
+A 1970s drama, by turns funny and tragic, set almost entirely on a locked ward and adapted from Ken Kesey's novel.
+Milos Forman directed it, and it swept the five major Academy Awards.
+Jack Nicholson and Louise Fletcher play the two adversaries.
+McMurphy clashes with Nurse Ratched while the silent Chief Bromden watches.
+
+@ Rocky | 1976
+A man going nowhere is handed one absurdly big chance.
+A small-time boxer who collects debts for a loan shark is picked to fight the heavyweight champion.
+A 1970s underdog sports drama set in working-class Philadelphia.
+It won the Academy Award for Best Picture, and its leading man also wrote the script.
+Sylvester Stallone stars with Talia Shire and Carl Weathers.
+A training run ends on the museum steps before the bout with Apollo Creed.
+
+@ Taxi Driver | 1976
+A lonely man who cannot sleep grows disgusted with everything he sees at night.
+A Vietnam veteran working night shifts in New York slides towards violence while fixating on a campaign worker and a young runaway.
+A bleak 1970s psychological drama soaked in neon and steam.
+Martin Scorsese directed it, and it won the Palme d'Or at Cannes.
+Robert De Niro, Jodie Foster and Cybill Shepherd star.
+Travis Bickle rehearses a confrontation in front of his mirror.
+
+@ Star Wars | 1977 | Star Wars: Episode IV - A New Hope
+A restless farm boy buys some second-hand machines and gets far more than he bargained for.
+A young man joins an old mystic and a smuggler to rescue a princess and destroy a moon-sized battle station.
+A 1970s space fantasy that launched a huge saga; this is the first one released.
+George Lucas wrote and directed it.
+Mark Hamill, Harrison Ford and Carrie Fisher lead the cast.
+Luke Skywalker switches off his targeting computer during a trench run.
+
+@ Grease | 1978
+A summer romance turns awkward when term begins.
+A clean-cut transfer student and the leader of a gang of greasers try to reconcile their summer fling with their school reputations.
+A 1970s musical comedy set in a 1950s American high school.
+It was adapted from a stage musical and directed by Randal Kleiser.
+John Travolta and Olivia Newton-John star.
+Danny and Sandy sing at a carnival while the T-Birds and Pink Ladies look on.
+
+@ Superman | 1978 | Superman: The Movie
+A baby sent away from a dying home grows into someone very unusual.
+An alien raised on a Kansas farm works as a newspaper reporter while secretly protecting the city from a scheming criminal.
+A 1970s comic-book adventure with a sincere, hopeful tone.
+Richard Donner directed it, with Marlon Brando as the hero's father.
+Christopher Reeve, Margot Kidder and Gene Hackman star.
+Clark Kent flies Lois Lane over Metropolis and later turns back time.
+
+@ Alien | 1979
+A crew is woken early to answer a mysterious signal.
+The workers on a commercial space tug bring a parasitic creature aboard, and it begins picking them off.
+A claustrophobic 1970s science-fiction horror film, the first of its series.
+Ridley Scott directed it, and its creature drew on the art of H. R. Giger.
+Sigourney Weaver, Tom Skerritt and John Hurt star.
+Ripley and Jones the cat try to escape the Nostromo after a very bad meal.
+
+@ The Shining | 1980
+A quiet winter job proves anything but restful.
+A struggling writer becomes caretaker of an isolated mountain hotel, where his mind unravels and his son has disturbing visions.
+A slow-building 1980 horror film set in snowbound Colorado.
+Stanley Kubrick directed it from a Stephen King novel.
+Jack Nicholson and Shelley Duvall star.
+Danny pedals past twin girls in the corridors of the Overlook.
+
+@ The Empire Strikes Back | 1980 | Star Wars: Episode V - The Empire Strikes Back
+Running away only leads the heroes into deeper trouble.
+Rebels flee an ice planet while one of them seeks training from a tiny elderly master in a swamp.
+A 1980 space fantasy, the darker middle chapter of a trilogy.
+Irvin Kershner directed it from a story by George Lucas.
+Mark Hamill, Harrison Ford and Carrie Fisher return.
+Yoda teaches Luke, Han is frozen in carbonite, and a family secret comes out on Cloud City.
+
+@ Raiders of the Lost Ark | 1981 | Indiana Jones and the Raiders of the Lost Ark
+A scholar with a very physical second job races some very bad people.
+In 1936 an archaeologist tries to find a sacred biblical chest before the Nazis can use it as a weapon.
+An early 1980s adventure in the style of old cinema serials.
+Steven Spielberg directed it, with George Lucas producing and sharing story credit.
+Harrison Ford and Karen Allen star.
+The hero, known as Indy, outruns a giant rolling boulder.
+
+@ E.T. the Extra-Terrestrial | 1982 | E.T.
+A child hides an unusual new friend from the grown-ups.
+A lonely boy shelters a stranded visitor from space and helps him contact his people.
+A warm 1980s family science-fiction film set in Californian suburbia.
+Steven Spielberg directed it, and John Williams won an Oscar for the score.
+Henry Thomas, Drew Barrymore and Dee Wallace star.
+Elliott's bicycle flies across the face of the moon.
+
+@ Blade Runner | 1982
+A retired specialist is pulled back for one last hunt.
+In a rain-drenched future Los Angeles, a detective tracks down artificial humans who have come to Earth seeking longer lives.
+A 1982 neo-noir science-fiction film based on a Philip K. Dick novel.
+Ridley Scott directed it, with a synthesizer score by Vangelis.
+Harrison Ford, Rutger Hauer and Sean Young star.
+Deckard listens to Roy Batty's rooftop farewell about memories lost in the rain.
+
+@ Ghostbusters | 1984
+Three academics lose their funding and go into business.
+New York scientists set up a pest-control service for the supernatural just as an ancient god prepares to arrive.
+A 1980s effects-filled comedy, the original rather than the 2016 reboot.
+Ivan Reitman directed, and two of the stars wrote the script.
+Bill Murray, Dan Aykroyd and Sigourney Weaver star.
+A giant marshmallow sailor stomps through Manhattan.
+
+@ The Terminator | 1984
+A waitress learns that her future is of great interest to someone.
+A cyborg assassin travels back to 1984 to kill a woman whose unborn son will lead humanity against the machines.
+A lean, dark mid-1980s science-fiction chase thriller, the first of its series.
+James Cameron directed it.
+Arnold Schwarzenegger, Linda Hamilton and Michael Biehn star.
+Kyle Reese protects Sarah Connor from Skynet's relentless killer.
+
+@ Back to the Future | 1985
+A teenager has to make sure his own parents fall for each other.
+A high-school student is sent thirty years into the past by a friend's invention and must repair the damage he causes.
+A 1980s science-fiction comedy set partly in 1955.
+Robert Zemeckis directed it.
+Michael J. Fox and Christopher Lloyd star.
+Marty McFly and Doc Brown harness a lightning strike to power a DeLorean.
+
+@ The Breakfast Club | 1985
+Five strangers are stuck together for one long Saturday.
+A group of students from different cliques spend detention in the school library and discover what they share.
+A talky 1980s coming-of-age film set in suburban Illinois.
+John Hughes wrote and directed it.
+Emilio Estevez, Molly Ringwald and Judd Nelson star.
+Bender punches the air as he crosses the football field.
+
+@ Top Gun | 1986
+A cocky young man competes to be the very best in the air.
+A reckless naval aviator attends an elite fighter school, where he finds rivalry, romance and loss.
+A slick 1980s military action drama full of sunsets and a pop soundtrack.
+Tony Scott directed it, and it won an Oscar for the song Take My Breath Away.
+Tom Cruise, Kelly McGillis and Val Kilmer star.
+Maverick and Goose fly, and the pilots play shirtless beach volleyball.
+
+@ Ferris Bueller's Day Off | 1986
+A charming schemer decides the weather is too good for lessons.
+A popular senior fakes illness and takes his girlfriend and anxious best friend on a tour of Chicago.
+A breezy 1980s teen comedy where the hero talks straight to the camera.
+John Hughes wrote and directed it.
+Matthew Broderick, Alan Ruck and Mia Sara star.
+A parade sing-along and a borrowed Ferrari worry Cameron.
+
+@ Dirty Dancing | 1987
+A family vacation changes a young woman's summer plans.
+A teenager at a resort in the Catskills falls for the staff's dance instructor and steps in as their partner.
+A 1980s romantic drama with music, set in 1963.
+It won an Oscar for the song (I've Had) The Time of My Life.
+Jennifer Grey and Patrick Swayze star.
+Johnny lifts Baby above his head in the finale.
+
+@ The Princess Bride | 1987
+A grandfather reads to a sick boy who expects to be bored.
+A farmhand turned masked adventurer sets out to rescue his true love from a scheming prince.
+A witty 1980s fairy-tale adventure told within a modern framing tale.
+Rob Reiner directed, and William Goldman adapted their own novel.
+Cary Elwes, Robin Wright and Mandy Patinkin star.
+Inigo Montoya hunts the six-fingered man while Westley becomes the Dread Pirate Roberts.
+
+@ Die Hard | 1988
+A visit to patch up a marriage goes badly wrong.
+A New York cop, barefoot in a Los Angeles skyscraper, takes on thieves posing as terrorists.
+A 1988 action thriller set on Christmas Eve, the first of its series.
+John McTiernan directed it.
+Bruce Willis and Alan Rickman star.
+John McClane battles Hans Gruber in Nakatomi Plaza.
+
+@ Who Framed Roger Rabbit | 1988
+A private eye who hates a certain kind of client takes the case anyway.
+In 1940s Hollywood, where cartoon characters live alongside people, a detective helps a performer accused of murder.
+A 1980s comedy mystery blending live action with animation.
+Robert Zemeckis directed it.
+Bob Hoskins and Christopher Lloyd star.
+Eddie Valiant meets Jessica and faces Judge Doom's vat of Dip.
+
+@ My Neighbor Totoro | 1988 | My Neighbour Totoro
+Two sisters move to the country and find they are not alone there.
+While their mother is in hospital, two girls befriend gentle forest spirits near their new home.
+A calm 1980s hand-drawn Japanese film set in rural postwar Japan.
+Hayao Miyazaki directed it for Studio Ghibli.
+The English dub made for Disney features sisters Dakota and Elle Fanning.
+Satsuki and Mei wait at a rainy bus stop and ride a cat-shaped bus.
+
+@ Big | 1988
+A wish at a carnival machine comes true overnight.
+A twelve-year-old wakes in an adult body and lands a job at a toy company.
+A sweet late-1980s fantasy comedy set in New York.
+Penny Marshall directed it.
+Tom Hanks and Elizabeth Perkins star.
+Josh Baskin dances out a tune on a giant floor piano.
+
+@ Rain Man | 1988
+A selfish dealer discovers he has a relative he never knew about.
+After his father leaves the fortune to an autistic brother, a young hustler takes him on a road trip across America.
+A late-1980s drama with comic touches.
+Barry Levinson directed it, and it won Best Picture.
+Dustin Hoffman and Tom Cruise star.
+Raymond Babbitt's gift for numbers pays off at the tables in Las Vegas.
+
+@ When Harry Met Sally... | 1989
+Two people argue for years about whether they can just be friends.
+After a shared drive from Chicago to New York, a pair keep crossing paths until friendship turns into something more.
+A late-1980s romantic comedy with autumn in Manhattan and couples telling how they got together.
+Rob Reiner directed from a Nora Ephron screenplay.
+Billy Crystal and Meg Ryan star.
+A very loud demonstration in Katz's Delicatessen impresses a nearby diner.
+
+@ Dead Poets Society | 1989
+A new teacher urges boys to think for themselves.
+At a strict boarding school in 1959, an English master inspires students to embrace poetry, with painful consequences.
+A late-1980s drama set in autumnal Vermont.
+Peter Weir directed it, and it won the Oscar for its original screenplay.
+Robin Williams, Robert Sean Leonard and Ethan Hawke star.
+Students climb onto their desks to salute Mr Keating.
+
+@ The Little Mermaid | 1989
+A curious daughter longs to live somewhere her father forbids.
+A young sea dweller trades her voice to a witch for legs so she can win a human prince.
+A 1989 hand-drawn animated musical that revived its studio's fortunes.
+Ron Clements and John Musker directed it, with songs by Alan Menken and Howard Ashman.
+Jodi Benson voices the heroine and Pat Carroll the villain.
+Sebastian sings Under the Sea to Ariel while Ursula schemes.
+
+@ Goodfellas | 1990
+A boy grows up wanting nothing more than to join the men across the street.
+The true-life rise and fall of a mob associate, narrated by himself across three decades.
+A fast, violent 1990 crime drama set in New York.
+Martin Scorsese directed it, and Joe Pesci won an Oscar.
+Ray Liotta, Robert De Niro and Joe Pesci star.
+Henry Hill takes Karen into the Copacabana through the kitchen in one long shot.
+
+@ Home Alone | 1990
+A wish for the family to vanish appears to be granted.
+An eight-year-old left behind at Christmas defends the house against two burglars with homemade traps.
+A 1990 family comedy set in suburban Chicago.
+Chris Columbus directed from a John Hughes script.
+Macaulay Culkin, Joe Pesci and Daniel Stern star.
+Kevin McCallister slaps on aftershave and takes on the Wet Bandits.
+
+@ Pretty Woman | 1990
+A business arrangement for one week turns into something else.
+A wealthy corporate raider hires a Hollywood Boulevard sex worker to accompany him, and they fall in love.
+A glossy 1990 romantic comedy set in Beverly Hills.
+Garry Marshall directed it.
+Julia Roberts and Richard Gere star.
+Vivian gets her revenge on snooty Rodeo Drive sales clerks.
+
+@ Edward Scissorhands | 1990
+A gentle outsider is brought down from the hill to the suburbs.
+An unfinished artificial young man with blades for fingers charms and then alarms a pastel-colored neighbourhood.
+A 1990 gothic fairy tale with romance and dark comedy.
+Tim Burton directed it, with music by Danny Elfman.
+Johnny Depp and Winona Ryder star.
+Kim dances in the snow from an ice sculpture being carved.
+
+@ The Silence of the Lambs | 1991
+A trainee needs help from someone she should fear.
+A young FBI recruit consults an imprisoned cannibal psychiatrist to catch another serial killer.
+A tense early-1990s psychological thriller.
+Jonathan Demme directed it, and it won all five major Academy Awards.
+Jodie Foster and Anthony Hopkins star.
+Clarice Starling questions Dr Hannibal Lecter through a glass wall.
+
+@ Beauty and the Beast | 1991
+A bookish young woman agrees to stay somewhere frightening to save a parent.
+In a French enchanted castle, a prisoner and her cursed captor slowly fall in love before a last petal drops.
+A 1991 hand-drawn animated musical, not the later live-action remake.
+It was the first animated feature nominated for the Best Picture Oscar.
+Paige O'Hara and Robby Benson provide the lead voices.
+Belle dances in the ballroom while Lumiere, Cogsworth and Mrs Potts look on and Gaston plots.
+
+@ Thelma & Louise | 1991
+A weekend getaway turns into a flight from the law.
+After a shooting outside a bar, two friends drive across the American Southwest with police closing in.
+An early-1990s road movie mixing drama, crime and comedy.
+Ridley Scott directed it, and Callie Khouri won an Oscar for the screenplay.
+Susan Sarandon and Geena Davis star.
+A 1966 Thunderbird convertible heads for the edge of the Grand Canyon.
+
+@ Aladdin | 1992
+A street thief finds that getting what you ask for is complicated.
+A poor young man with a magic lamp tries to win a princess while a royal adviser schemes for power.
+A 1992 hand-drawn animated musical comedy, not the later live-action remake.
+Ron Clements and John Musker directed, and it won Oscars for score and song.
+Robin Williams voices a shape-shifting blue scene-stealer, alongside Scott Weinger.
+Jasmine takes a magic carpet ride while Jafar and Iago plot.
+
+@ Jurassic Park | 1993
+Experts are invited to preview an attraction that is not quite ready.
+On an island off Costa Rica, cloned prehistoric animals break loose when the security system fails.
+A 1993 effects-driven adventure thriller, the first of its series.
+Steven Spielberg directed from a Michael Crichton novel.
+Sam Neill, Laura Dern and Jeff Goldblum star.
+A trembling glass of water announces the T. rex.
+
+@ Schindler's List | 1993
+A profiteer gradually decides that some things matter more than money.
+A German businessman saves over a thousand Jewish workers from the Holocaust by employing them in factories.
+A harrowing 1990s war drama shot mostly in black and white, set in occupied Poland.
+Steven Spielberg directed it, winning Best Director and Best Picture.
+Liam Neeson, Ben Kingsley and Ralph Fiennes star.
+Itzhak Stern helps type names while a girl in a red coat is glimpsed in Krakow.
+
+@ Groundhog Day | 1993
+A grumpy man finds tomorrow never arrives.
+A television weatherman covering a small-town festival relives the same February date over and over.
+An early-1990s fantasy comedy set in snowy Pennsylvania.
+Harold Ramis directed it.
+Bill Murray and Andie MacDowell star.
+Phil Connors is woken by Sonny and Cher on the radio in Punxsutawney.
+
+@ Mrs. Doubtfire | 1993
+A father goes to extreme lengths to see more of his children.
+After a divorce, an out-of-work voice actor disguises himself as an elderly British nanny in his ex-wife's home.
+An early-1990s family comedy set in San Francisco.
+Chris Columbus directed it, and it won the Oscar for makeup.
+Robin Williams, Sally Field and Pierce Brosnan star.
+Daniel Hillard juggles two identities at one restaurant dinner.
+
+@ Pulp Fiction | 1994
+The bad days of several Los Angeles lowlifes overlap.
+Hitmen, a boxer and a gang boss's wife feature in interlocking crime tales told out of order.
+A stylish mid-1990s crime film with black comedy and surf guitar.
+Quentin Tarantino won the Palme d'Or and an Oscar for the screenplay.
+John Travolta, Samuel L. Jackson and Uma Thurman star.
+Vincent and Mia dance the twist at Jack Rabbit Slim's.
+
+@ Forrest Gump | 1994
+A simple man keeps turning up at history's big moments.
+From a bench, a kind Alabama man recounts football, war, business and his lifelong love for a childhood friend.
+A 1990s comedy-drama spanning several decades of American life.
+Robert Zemeckis directed it, and it won Best Picture.
+Tom Hanks, Robin Wright and Gary Sinise star.
+Jenny, Lieutenant Dan and a box of chocolates figure large.
+
+@ The Shawshank Redemption | 1994
+Patience and a small hobby go a very long way.
+A banker convicted of murdering his wife forms a lasting friendship behind bars over nearly twenty years.
+A 1990s prison drama set in Maine, mostly from the late 1940s to the 1960s.
+Frank Darabont directed from a Stephen King novella.
+Tim Robbins and Morgan Freeman star.
+Andy Dufresne's poster hides a secret that Red only learns later.
+
+@ The Lion King | 1994
+A young heir runs away after believing a tragedy was his fault.
+A cub flees the savanna when his uncle seizes power, then grows up and returns to claim his place.
+A 1994 hand-drawn animated musical, not the 2019 remake.
+Hans Zimmer won an Oscar for the score, with songs by Elton John and Tim Rice.
+Matthew Broderick, Jeremy Irons and James Earl Jones provide voices.
+Simba, Scar, Timon and Pumbaa appear, and Hakuna Matata is sung.
+
+@ Toy Story | 1995
+A favorite fears being replaced by the latest thing.
+A cowboy doll's jealousy of a flashy space ranger leaves both stranded away from their owner.
+A 1995 family comedy and the first fully computer-animated feature film.
+John Lasseter directed it for Pixar.
+Tom Hanks and Tim Allen provide the lead voices.
+Woody and Buzz Lightyear escape from Sid's house.
+
+@ Se7en | 1995 | Seven
+An old hand and a hothead share one grim week.
+Two detectives hunt a killer who stages each murder around a deadly sin.
+A very dark mid-1990s crime thriller in a nameless rainy city.
+David Fincher directed it.
+Brad Pitt, Morgan Freeman and Gwyneth Paltrow star.
+Somerset and Mills open a delivery box in an empty field.
+
+@ Apollo 13 | 1995
+A routine trip becomes a fight to get home.
+After an oxygen tank explodes, three astronauts and ground control improvise to return safely.
+A 1990s true-story drama set in 1970.
+Ron Howard directed it.
+Tom Hanks, Kevin Bacon and Bill Paxton star.
+Commander Jim Lovell loops round the Moon while Gene Kranz runs Mission Control.
+
+@ Fargo | 1996
+A desperate salesman's scheme unravels in the snow.
+A car dealer hires two crooks to kidnap his own wife, and a pregnant police chief investigates the resulting killings.
+A 1990s black-comedy crime film set in frozen Minnesota and North Dakota.
+Joel and Ethan Coen made it, winning an Oscar for the screenplay.
+Frances McDormand, William H. Macy and Steve Buscemi star.
+Marge Gunderson interrupts some grisly work with a woodchipper.
+
+@ Independence Day | 1996
+Enormous shadows appear over the world's cities.
+A fighter pilot, a cable technician and the President lead the fight against an alien invasion.
+A mid-1990s disaster spectacle set over a July holiday.
+Roland Emmerich directed it, and it won an Oscar for visual effects.
+Will Smith, Jeff Goldblum and Bill Pullman star.
+A computer virus is uploaded to the mothership after the White House is destroyed.
+
+@ Titanic | 1997
+An elderly woman tells treasure hunters about a few days she never forgot.
+A wealthy young passenger and a penniless artist fall in love aboard a doomed maiden voyage.
+A 1990s epic romance and disaster film set in 1912.
+James Cameron directed it, and it won eleven Oscars.
+Leonardo DiCaprio and Kate Winslet star.
+Jack and Rose stand with arms outstretched at the bow.
+
+@ Good Will Hunting | 1997
+A cleaner solves something he was never meant to see.
+A troubled young math genius from South Boston is pushed into therapy and has to face his past.
+A late-1990s drama set around Boston and Cambridge.
+Gus Van Sant directed, and two of its young stars won an Oscar for writing it.
+Matt Damon, Robin Williams and Ben Affleck star.
+Sean lectures the young genius on a park bench and later insists that it is not his fault.
+
+@ Men in Black | 1997
+A police officer is recruited into a job that officially does not exist.
+Secret agents who police extraterrestrials on Earth race to stop a giant bug from seizing a tiny galaxy.
+A late-1990s science-fiction comedy set in New York.
+Barry Sonnenfeld directed it, and it won an Oscar for makeup.
+Will Smith and Tommy Lee Jones star.
+Agents J and K wear dark suits and wipe memories with a flashing device.
+
+@ The Big Lebowski | 1998
+A case of mistaken identity ruins a rug.
+A laid-back Los Angeles bowler is drawn into a kidnapping plot after being confused with a millionaire.
+A late-1990s shaggy crime comedy.
+Joel and Ethan Coen made it.
+Jeff Bridges, John Goodman and Julianne Moore star.
+The Dude drinks White Russians and bowls with Walter and Donny.
+
+@ The Truman Show | 1998
+A cheerful man begins to suspect his town is too perfect.
+An insurance salesman discovers his whole life has been broadcast from a giant set since birth.
+A late-1990s satirical comedy-drama about media and surveillance.
+Peter Weir directed from an Andrew Niccol script.
+Jim Carrey, Laura Linney and Ed Harris star.
+A boat bumps into a painted sky at the edge of Seahaven.
+
+@ Saving Private Ryan | 1998
+A few men are risked to bring one man home.
+After the Normandy landings, a squad searches for a paratrooper whose brothers have all been killed.
+A gritty late-1990s Second World War drama.
+Steven Spielberg won the Best Director Oscar for it.
+Tom Hanks, Matt Damon and Tom Sizemore star.
+Captain Miller leads the way through Omaha Beach and a bridge defence.
+
+@ The Matrix | 1999
+An office worker learns that nothing around him is what it seems.
+A hacker joins rebels who reveal that humanity lives inside a simulation run by machines.
+A 1999 cyberpunk action film, the first of its series.
+The Wachowskis directed it, and it won four Oscars.
+Keanu Reeves, Laurence Fishburne and Carrie-Anne Moss star.
+Neo takes the red pill from Morpheus and bends back to dodge bullets.
+
+@ Fight Club | 1999
+A sleepless office drone meets a man who sells soap.
+A disaffected narrator and a charismatic stranger start underground bare-knuckle brawls that grow into something dangerous.
+A dark, satirical 1999 drama.
+David Fincher directed from a Chuck Palahniuk novel.
+Brad Pitt, Edward Norton and Helena Bonham Carter star.
+Tyler Durden lays down the rules in a basement.
+
+@ The Sixth Sense | 1999
+A troubled boy carries a secret he is afraid to share.
+A child psychologist tries to help a frightened nine-year-old who says he can see the dead.
+A hushed 1999 supernatural thriller set in Philadelphia, famous for its ending.
+M. Night Shyamalan wrote and directed it.
+Bruce Willis, Haley Joel Osment and Toni Collette star.
+Cole whispers to Dr Malcolm Crowe from under a blanket.
+
+@ Gladiator | 2000
+A man who only wants to go home is given a very different road.
+A Roman general betrayed by the emperor's son fights as a slave in the arena to avenge his family.
+A 2000 historical action epic.
+Ridley Scott directed it, and it won Best Picture.
+Russell Crowe, Joaquin Phoenix and Connie Nielsen star.
+Maximus removes a helmet in the Colosseum and faces Commodus.
+
+@ Cast Away | 2000
+A man ruled by the clock suddenly has all the time in the world.
+A courier company troubleshooter survives a plane crash and spends years alone on a Pacific island.
+A 2000 survival drama with long stretches of no dialogue.
+Robert Zemeckis directed it.
+Tom Hanks and Helen Hunt star.
+Chuck Noland talks to a volleyball named Wilson.
+
+@ Shrek | 2001
+A grumpy loner wants their property back.
+An ogre and a talkative donkey set out to rescue a princess for a tiny lord.
+A 2001 computer-animated comedy that mocks fairy tales.
+It won the first Academy Award for Best Animated Feature.
+Mike Myers, Eddie Murphy and Cameron Diaz provide the voices.
+Fiona has a secret after sunset, and Lord Farquaad rules Duloc.
+
+@ Spirited Away | 2001
+A sulky girl has to go to work to rescue her parents.
+A ten-year-old trapped in a world of spirits takes a job at a bathhouse after her mother and father become pigs.
+A 2001 hand-drawn Japanese fantasy.
+Hayao Miyazaki directed it, and it won the Oscar for animated feature.
+Daveigh Chase and Suzanne Pleshette lead the English-language voice cast.
+Chihiro meets Haku, Yubaba and the masked No-Face.
+
+@ Amélie | 2001 | Le Fabuleux Destin d'Amélie Poulain
+A shy young woman secretly meddles in other people's happiness.
+A Paris waitress performs hidden good deeds while working up the courage to pursue her own romance.
+A whimsical 2001 French comedy set in Montmartre.
+Jean-Pierre Jeunet directed it.
+Audrey Tautou and Mathieu Kassovitz star.
+A traveling garden gnome, a photo booth album and a cracked creme brulee.
+
+@ Harry Potter and the Philosopher's Stone | 2001 | Harry Potter and the Sorcerer's Stone
+A neglected boy receives a great many letters.
+An orphan learns he is a wizard, starts at a boarding school for magic and protects a hidden treasure.
+A 2001 British-American family fantasy, the first of a long series.
+Chris Columbus directed it.
+Daniel Radcliffe, Emma Watson and Rupert Grint star.
+Hagrid brings the news, and a giant chess game guards the way at Hogwarts.
+
+@ The Lord of the Rings: The Fellowship of the Ring | 2001
+A quiet homebody inherits a dangerous piece of jewelry.
+A hobbit sets out with eight companions to destroy a dark ruler's source of power.
+A 2001 epic fantasy, the opening part of a trilogy filmed in New Zealand.
+Peter Jackson directed it.
+Elijah Wood, Ian McKellen and Viggo Mortensen star.
+Gandalf faces the Balrog in Moria as Frodo flees.
+
+@ Monsters, Inc. | 2001
+Workers who frighten for a living meet something that frightens them.
+Two colleagues at a power company that harvests children's screams must secretly return a little girl home.
+A 2001 Pixar comedy.
+Pete Docter directed it, and Randy Newman won an Oscar for a song.
+John Goodman and Billy Crystal provide the lead voices.
+Sulley and Mike chase Boo through a vast store of bedroom doors.
+
+@ Catch Me If You Can | 2002
+A teenager discovers that confidence and a uniform open doors.
+A young con artist poses as a pilot, doctor and lawyer while an FBI agent pursues him.
+A breezy 1960s-set crime drama released in 2002.
+Steven Spielberg directed it, inspired by Frank Abagnale's memoir.
+Leonardo DiCaprio and Tom Hanks star.
+Frank Jr. forges checks and gets festive phone calls with Carl Hanratty.
+
+@ Spider-Man | 2002
+A shy student gets a bite that changes everything.
+A New York teenager gains strange powers, loses his uncle and takes on a masked villain on a glider.
+A 2002 superhero adventure, the first of a trilogy.
+Sam Raimi directed it.
+Tobey Maguire, Kirsten Dunst and Willem Dafoe star.
+Peter Parker shares an upside-down kiss with Mary Jane.
+
+@ Finding Nemo | 2003
+An overprotective parent has to cross a very wide space.
+A clownfish searches the ocean for a son taken by a diver to a dentist's aquarium in Sydney.
+A 2003 Pixar family adventure.
+Andrew Stanton directed it, and it won the Oscar for animated feature.
+Albert Brooks and Ellen DeGeneres provide lead voices.
+Marlin and Dory ride the East Australian Current with sea turtles.
+
+@ Pirates of the Caribbean: The Curse of the Black Pearl | 2003
+A blacksmith teams up with a man of very doubtful reputation.
+An eccentric captain helps rescue a governor's daughter from an undead crew hunting cursed gold.
+A 2003 swashbuckler based on a theme-park ride, the first of its series.
+Gore Verbinski directed it.
+Johnny Depp, Orlando Bloom and Keira Knightley star.
+Jack Sparrow and Will Turner fight Barbossa's skeletons in the moonlight.
+
+@ Love Actually | 2003
+Many people's hearts are in a muddle as the holidays approach.
+Interlinked London stories follow romances and heartbreaks in the weeks before Christmas.
+A 2003 British ensemble romantic comedy.
+Richard Curtis wrote and directed it.
+Hugh Grant, Emma Thompson and Colin Firth are among the stars.
+A silent declaration on cue cards and a dancing Prime Minister.
+
+@ Mean Girls | 2004
+A newcomer studies the local wildlife of a new school.
+A teenager raised in Africa infiltrates a ruling clique and starts turning into one of them.
+A sharp 2004 teen comedy, the original rather than the 2024 musical version.
+Tina Fey wrote it and Mark Waters directed.
+Lindsay Lohan and Rachel McAdams star.
+Cady, Regina George and the Burn Book.
+
+@ Eternal Sunshine of the Spotless Mind | 2004
+A couple try the most drastic way of getting over each other.
+After a breakup, a man undergoes a procedure to erase an ex from memory, then fights to hold on.
+A 2004 romantic drama with science-fiction and surreal touches.
+Michel Gondry directed, and Charlie Kaufman shared an Oscar for the screenplay.
+Jim Carrey and Kate Winslet star.
+Joel and Clementine lie on frozen ice and meet again at Montauk.
+
+@ The Incredibles | 2004
+A family is told to hide what makes it special.
+A retired hero stuck in an insurance job is lured back to action, and the whole household has to rescue him.
+A 2004 Pixar superhero comedy with a retro style.
+Brad Bird wrote and directed it.
+Craig T. Nelson, Holly Hunter and Samuel L. Jackson provide voices.
+Bob Parr, Violet, Dash and the designer Edna Mode battle Syndrome.
+
+@ Shaun of the Dead | 2004
+A slacker tries to win back a girlfriend during a very bad weekend.
+A London electronics salesman and a lazy flatmate face a zombie outbreak and head for the pub.
+A 2004 British horror comedy.
+Edgar Wright directed and co-wrote it with its leading man.
+Simon Pegg, Nick Frost and Kate Ashfield star.
+The survivors barricade themselves in the Winchester.
+
+@ The Devil Wears Prada | 2006
+A graduate takes a job many would envy and soon regrets it.
+An aspiring journalist becomes assistant to the terrifying editor of a fashion magazine.
+A 2006 comedy-drama set in New York and Paris.
+David Frankel directed from a Lauren Weisberger novel.
+Meryl Streep, Anne Hathaway and Emily Blunt star.
+Andy endures Miranda Priestly and a lecture about a cerulean sweater.
+
+@ The Departed | 2006
+Two moles race to unmask each other.
+In Boston, an undercover officer joins a crime boss's gang while the boss's own man rises through the police.
+A tense 2006 crime thriller remaking a Hong Kong film.
+Martin Scorsese finally won the Best Director Oscar for it.
+Leonardo DiCaprio, Matt Damon and Jack Nicholson star.
+Billy Costigan and Colin Sullivan circle Frank Costello.
+
+@ Pan's Labyrinth | 2006
+A lonely girl is given three tasks by a strange creature.
+In 1944 Spain, a child escapes her brutal stepfather's world through a faun who says she is a lost princess.
+A dark 2006 Spanish-language fantasy.
+Guillermo del Toro directed it, and it won three Oscars.
+Ivana Baquero, Sergi López and Maribel Verdú star.
+Ofelia tiptoes past the Pale Man, whose eyes sit in its hands.
+
+@ Ratatouille | 2007
+A gifted cook has an obvious problem with hygiene inspectors.
+A rat with a refined palate teams up with a clumsy young man in a famous Paris restaurant.
+A 2007 Pixar comedy.
+Brad Bird directed it, and it won the Oscar for animated feature.
+Patton Oswalt and Peter O'Toole provide voices.
+Remy steers Linguini by the hair and wins over the critic Anton Ego.
+
+@ No Country for Old Men | 2007
+A hunter helps himself to money that is not his.
+After finding drug cash in the Texas desert, a welder is pursued by a relentless killer while an aging sheriff follows.
+A spare, violent 2007 neo-western thriller.
+Joel and Ethan Coen directed it, winning Best Picture.
+Javier Bardem, Josh Brolin and Tommy Lee Jones star.
+Anton Chigurh asks a shopkeeper to call a coin toss.
+
+@ Juno | 2007
+A sharp-tongued teenager has a big decision to make.
+A pregnant high-school student chooses a couple to adopt her baby.
+A quirky 2007 indie comedy-drama with an acoustic soundtrack.
+Jason Reitman directed, and Diablo Cody won an Oscar for the script.
+Elliot Page, Michael Cera and Jennifer Garner star.
+Bleeker gets the news, along with a hamburger phone and orange mints.
+
+@ WALL-E | 2008
+A lonely cleaner keeps working long after everyone has left.
+A small robot on an abandoned, trash-covered Earth follows a sleek probe into space.
+A 2008 Pixar science-fiction romance with little dialogue early on.
+Andrew Stanton directed it, and it won the Oscar for animated feature.
+Ben Burtt and Elissa Knight voice the two machines.
+EVE guards a tiny plant aboard the Axiom.
+
+@ The Dark Knight | 2008
+A city's protectors are tested by a man who wants chaos.
+A masked vigilante, a lieutenant and a district attorney confront an anarchic criminal with a painted grin.
+A grim 2008 superhero crime thriller, the middle of a trilogy.
+Christopher Nolan directed it, and a supporting actor won a posthumous Oscar.
+Christian Bale, Heath Ledger and Aaron Eckhart star.
+The Joker performs a pencil trick, and Harvey Dent flips a coin.
+
+@ Mamma Mia! | 2008
+A bride-to-be sends three invitations without telling her parent.
+On a Greek island, a young woman tries to discover which of three men is her father before her wedding.
+A sunny 2008 jukebox musical built around ABBA songs.
+Phyllida Lloyd directed it, adapting the stage hit.
+Meryl Streep, Amanda Seyfried and Pierce Brosnan star.
+Sophie invites Sam, Harry and Bill to Donna's hotel.
+
+@ Up | 2009
+An elderly widower finally sets off on a long-postponed trip.
+A retired balloon seller floats his house to South America and finds a young stowaway aboard.
+A 2009 Pixar adventure with a famously tearful opening.
+Pete Docter directed it, and it won Oscars for animated feature and score.
+Edward Asner and Jordan Nagai provide voices.
+Carl and Russell meet Dug the talking dog and a bird called Kevin.
+
+@ Avatar | 2009
+A man who cannot walk gets a new body.
+A former marine on a distant moon joins the native people through a remotely controlled hybrid.
+A 2009 science-fiction epic that popularized modern 3D.
+James Cameron directed it.
+Sam Worthington, Zoe Saldana and Sigourney Weaver star.
+Jake Sully and Neytiri defend the Na'vi on Pandora.
+
+@ The Hangover | 2009
+Some friends wake up with no idea what happened.
+After a wild bachelor party in Las Vegas, three men must retrace the night to find the missing groom.
+A raucous 2009 comedy, the first of a trilogy.
+Todd Phillips directed it.
+Bradley Cooper, Ed Helms and Zach Galifianakis star.
+Phil, Stu and Alan find a tiger in the bathroom.
+
+@ Inception | 2010
+A thief is hired to leave something behind.
+A specialist in stealing secrets from sleepers leads a team to plant an idea in an heir's mind.
+A 2010 science-fiction heist thriller with layers within layers.
+Christopher Nolan wrote and directed it.
+Leonardo DiCaprio, Joseph Gordon-Levitt and Elliot Page star.
+Cobb spins a small top and Paris folds over on itself.
+
+@ The Social Network | 2010
+A rejected student builds something that connects millions.
+The founding of a Harvard website leads to lawsuits from friends and rivals.
+A brisk 2010 biographical drama set in the early 2000s.
+David Fincher directed, and Aaron Sorkin won an Oscar for the screenplay.
+Jesse Eisenberg, Andrew Garfield and Justin Timberlake star.
+Mark Zuckerberg falls out with Eduardo Saverin while the Winklevoss twins sue.
+
+@ The King's Speech | 2010
+A reluctant public figure needs help to be heard.
+A British royal with a stammer works with an unorthodox Australian therapist as war approaches.
+A 2010 historical drama set in the 1930s.
+Tom Hooper directed it, and it won Best Picture.
+Colin Firth, Geoffrey Rush and Helena Bonham Carter star.
+Bertie practises with Lionel Logue before a wartime broadcast.
+
+@ The Hunger Games | 2012
+A girl volunteers to take a sibling's place.
+In a ruined future nation, teenagers are chosen by lottery to fight to the death on television.
+A 2012 dystopian adventure, the first of a series.
+Gary Ross directed from Suzanne Collins's novel.
+Jennifer Lawrence, Josh Hutcherson and Liam Hemsworth star.
+Katniss Everdeen and Peeta represent District 12.
+
+@ Django Unchained | 2012
+A freed man sets out to get his wife back.
+A German bounty hunter trains a former slave, and they scheme against a cruel Mississippi plantation owner.
+A violent 2012 western set before the American Civil War.
+Quentin Tarantino won an Oscar for the screenplay.
+Jamie Foxx, Christoph Waltz and Leonardo DiCaprio star.
+Dr Schultz helps rescue Broomhilda from Calvin Candie's estate.
+
+@ Frozen | 2013
+A secret power drives two siblings apart.
+A princess searches for her sister, a queen whose ice magic has trapped their kingdom in winter.
+A 2013 computer-animated Disney musical.
+Chris Buck and Jennifer Lee directed it, and it won two Oscars.
+Kristen Bell and Idina Menzel provide lead voices.
+Anna, Elsa, a snowman called Olaf and the song Let It Go.
+
+@ Gravity | 2013
+A repair job leaves two people drifting.
+Debris destroys a shuttle, stranding a medical engineer who must find a way back to Earth.
+A tense 2013 space survival thriller with very long takes.
+Alfonso Cuarón directed it, winning one of its seven Oscars.
+Sandra Bullock and George Clooney star.
+Dr Ryan Stone curls up weightless after reaching an airlock.
+
+@ The Grand Budapest Hotel | 2014
+A devoted concierge is left something very valuable.
+A fastidious head of staff and a lobby boy are caught up in murder and a stolen painting between the world wars.
+A 2014 comedy with pastel colors and symmetrical frames, set in an invented European country.
+Wes Anderson directed it, and it won four Oscars.
+Ralph Fiennes and Tony Revolori star.
+Monsieur Gustave and Zero smuggle out Boy with Apple.
+
+@ Interstellar | 2014
+A parent leaves home with no promise of when they will return.
+With crops failing on Earth, a former pilot travels through a wormhole to find humanity a new home.
+A 2014 science-fiction epic about time and family.
+Christopher Nolan directed it, and it won an Oscar for visual effects.
+Matthew McConaughey, Anne Hathaway and Jessica Chastain star.
+Cooper signals to Murph from behind a bookshelf.
+
+@ Whiplash | 2014
+A student will bleed to be remembered.
+A young drummer at an elite music conservatory is pushed to breaking point by an abusive instructor.
+An intense 2014 drama about jazz and ambition.
+Damien Chazelle directed, and J. K. Simmons won an Oscar.
+Miles Teller and J. K. Simmons star.
+Fletcher throws a chair at Andrew over tempo.
+
+@ Paddington | 2014
+A polite arrival at a railway station needs somewhere to stay.
+A young bear from Peru is taken in by a London family while a museum taxidermist plots to catch him.
+A 2014 family comedy mixing live action and computer animation.
+Paul King directed it, based on Michael Bond's books.
+Ben Whishaw, Hugh Bonneville and Nicole Kidman star.
+The Browns meet a marmalade lover with a red hat.
+
+@ Mad Max: Fury Road | 2015
+A desert convoy runs off with a tyrant's most guarded cargo.
+In a wasteland, a drifter and a one-armed driver help a warlord's captive wives escape.
+A 2015 post-apocalyptic chase film, a late entry in an older series.
+George Miller directed it, and it won six Oscars.
+Tom Hardy and Charlize Theron star.
+Furiosa flees Immortan Joe while a guitarist shoots flames.
+
+@ Inside Out | 2015
+Small voices disagree about how to run one young life.
+The emotions in an eleven-year-old's head struggle to cope with a move to San Francisco.
+A 2015 Pixar comedy-drama.
+Pete Docter directed it, and it won the Oscar for animated feature.
+Amy Poehler and Phyllis Smith provide lead voices.
+Joy and Sadness meet Bing Bong while Riley grows up.
+
+@ The Martian | 2015
+A man presumed dead has to grow his own dinner.
+Stranded on another planet, an astronaut botanist uses science to survive until rescue.
+A 2015 upbeat science-fiction survival story.
+Ridley Scott directed from an Andy Weir novel.
+Matt Damon, Jessica Chastain and Chiwetel Ejiofor star.
+Mark Watney farms potatoes and grumbles about disco.
+
+@ La La Land | 2016
+Two dreamers find that success and romance pull different ways.
+A jazz pianist and an aspiring actress fall in love while chasing their ambitions in Los Angeles.
+A 2016 romantic musical with a bittersweet ending.
+Damien Chazelle won the Best Director Oscar for it.
+Ryan Gosling and Emma Stone star.
+Mia and Sebastian dance among the stars at the Griffith Observatory.
+
+@ Zootopia | 2016 | Zootropolis
+A small rookie is determined to prove everyone wrong.
+A rabbit police officer and a fox hustler investigate missing predators in a city of animals.
+A 2016 Disney animated buddy comedy with a mystery.
+It won the Oscar for animated feature.
+Ginnifer Goodwin and Jason Bateman provide lead voices.
+Judy Hopps and Nick Wilde wait on a painfully slow sloth.
+
+@ Arrival | 2016
+An expert in words is asked to make first contact.
+When giant craft appear around the world, a linguist works to decipher the visitors' circular writing.
+A thoughtful 2016 science-fiction drama.
+Denis Villeneuve directed from a Ted Chiang story.
+Amy Adams, Jeremy Renner and Forest Whitaker star.
+Dr Louise Banks nicknames two seven-limbed beings Abbott and Costello.
+
+@ Moana | 2016 | Vaiana
+A chief's daughter is called beyond the reef.
+A Polynesian teenager sails to find a demigod and return a stolen heart to save her island.
+A 2016 Disney animated musical, not a live-action version.
+Ron Clements and John Musker directed, with songs co-written by Lin-Manuel Miranda.
+Auli'i Cravalho and Dwayne Johnson provide lead voices.
+Maui sings You're Welcome before the pair confront Te Ka.
+
+@ Get Out | 2017
+Meeting a partner's family goes worse than expected.
+A Black photographer's weekend with a white girlfriend's parents reveals something sinister.
+A 2017 satirical horror film.
+It was Jordan Peele's directing debut and earned an Oscar for the screenplay.
+Daniel Kaluuya and Allison Williams star.
+A teaspoon stirring a cup sends Chris into the Sunken Place.
+
+@ Coco | 2017
+A boy who loves music is born into a family that bans it.
+A young Mexican guitarist crosses into the Land of the Dead to uncover his family's history.
+A 2017 Pixar musical fantasy set on the Day of the Dead.
+Lee Unkrich directed it, and it won two Oscars.
+Anthony Gonzalez and Gael García Bernal provide voices.
+Miguel sings Remember Me to his great-grandmother.
+
+@ Dunkirk | 2017
+Getting home is the only victory on offer.
+Allied soldiers trapped on a French beach await evacuation, told across land, sea and air.
+A tense 2017 war film with little dialogue and three interwoven timelines.
+Christopher Nolan directed it, and it won three Oscars.
+Fionn Whitehead, Mark Rylance and Tom Hardy star.
+Small civilian boats arrive while a Spitfire pilot watches his fuel.
+
+@ Black Panther | 2018
+A new ruler must defend a nation that hides its wealth.
+The heir to a secretive, technologically advanced African kingdom faces a challenger with a claim to the throne.
+A 2018 Marvel superhero film.
+Ryan Coogler directed it, and it won three Oscars.
+Chadwick Boseman, Michael B. Jordan and Lupita Nyong'o star.
+T'Challa battles Killmonger in Wakanda.
+
+@ Spider-Man: Into the Spider-Verse | 2018
+A teenager learns he is not the only one with his new gift.
+A Brooklyn boy gains powers and meets other versions of a hero from parallel universes.
+A 2018 animated film with a comic-book look.
+It won the Oscar for animated feature, with Phil Lord among its writers.
+Shameik Moore and Jake Johnson provide voices.
+Miles Morales takes a leap of faith alongside Gwen and Peter B. Parker.
+
+@ A Quiet Place | 2018
+A family lives by one very strict household rule.
+Survivors on a farm communicate in sign language to avoid creatures that hunt by sound.
+A 2018 post-apocalyptic horror film.
+John Krasinski directed it and also appears.
+Emily Blunt and John Krasinski star.
+Evelyn goes into labor after stepping on a nail.
+
+@ Parasite | 2019 | Gisaengchung
+A hard-up household finds work, one member at a time.
+A poor family schemes its way into jobs with a rich one, until a secret under the house surfaces.
+A 2019 South Korean black-comedy thriller about class.
+Bong Joon Ho directed it, and it was the first non-English-language Best Picture winner.
+Song Kang-ho, Choi Woo-shik and Park So-dam star.
+The Kims tutor the Park children, and a scholar's rock keeps reappearing.
+
+@ Knives Out | 2019
+A celebrated author's birthday is followed by a death.
+A private detective questions a squabbling wealthy family and a kind nurse after a mystery novelist dies.
+A playful 2019 whodunit set in a Massachusetts mansion.
+Rian Johnson wrote and directed it.
+Daniel Craig, Ana de Armas and Chris Evans star.
+Benoit Blanc investigates the Thrombeys, and Marta cannot lie without throwing up.
+
+@ Joker | 2019
+A failing entertainer is pushed past breaking point.
+A lonely party clown in a decaying city descends into violence and becomes a symbol of unrest.
+A bleak 2019 psychological drama based on a comic-book villain.
+Todd Phillips directed, and its leading man won an Oscar.
+Joaquin Phoenix and Robert De Niro star.
+Arthur Fleck dances down a long outdoor stairway in Gotham.
+
+@ Dune | 2021
+A noble family accepts a gift that is really a trap.
+The heir of a great house arrives on a desert planet that holds the universe's most valuable substance.
+A 2021 science-fiction epic, not the 1984 version.
+Denis Villeneuve directed it, and it won six Oscars.
+Timothée Chalamet, Rebecca Ferguson and Zendaya star.
+Paul Atreides flees giant sandworms on Arrakis.
+
+@ Encanto | 2021
+The one ordinary child in a gifted family notices cracks.
+In the Colombian mountains, a girl without powers tries to save the magic of her family's living house.
+A 2021 Disney animated musical.
+It won the Oscar for animated feature, with songs by Lin-Manuel Miranda.
+Stephanie Beatriz and John Leguizamo provide voices.
+Mirabel searches for Bruno, whom nobody talks about.
+
+@ Everything Everywhere All at Once | 2022
+A tax audit turns out to be the least of someone's problems.
+A laundromat owner must tap into the skills of parallel selves to save the multiverse and a daughter.
+A frantic 2022 action comedy-drama.
+The duo known as Daniels directed it, and it won seven Oscars including Best Picture.
+Michelle Yeoh, Ke Huy Quan and Jamie Lee Curtis star.
+Evelyn faces Jobu Tupaki, hot-dog fingers and a very full bagel.
+
+@ Barbie | 2023
+A perfect life develops some worrying flaws.
+A doll leaves a pink paradise for the real world, with a tag-along companion in tow.
+A 2023 comedy fantasy with songs and satire.
+Greta Gerwig directed it, and it won an Oscar for original song.
+Margot Robbie and Ryan Gosling star.
+Ken sings about just being Ken.
+
+@ Oppenheimer | 2023
+A brilliant man is haunted by what he helped to make.
+A physicist leads the secret wartime project to build the first atomic bomb and is later put under suspicion.
+A 2023 biographical drama moving between color and black and white.
+Christopher Nolan won the Best Director Oscar for it.
+Cillian Murphy, Emily Blunt and Robert Downey Jr. star.
+The Trinity test lights up the New Mexico desert.
+
+== TITLES
+1921: The Kid
+1925: The Gold Rush
+1927: Metropolis; The General
+1931: City Lights; Dracula; Frankenstein
+1933: King Kong
+1934: It Happened One Night
+1936: Modern Times
+1937: Snow White and the Seven Dwarfs
+1938: Bringing Up Baby; The Adventures of Robin Hood
+1939: Gone with the Wind; The Wizard of Oz; Mr. Smith Goes to Washington; Stagecoach
+1940: Pinocchio; Fantasia; Rebecca; The Great Dictator
+1941: Citizen Kane; The Maltese Falcon; Dumbo
+1942: Casablanca; Bambi
+1944: Double Indemnity
+1946: It's a Wonderful Life
+1949: The Third Man
+1950: Cinderella; Sunset Boulevard; All About Eve; Rashomon
+1951: Alice in Wonderland; A Streetcar Named Desire
+1952: Singin' in the Rain; High Noon
+1953: Roman Holiday; Peter Pan
+1954: Seven Samurai; Rear Window; On the Waterfront; Godzilla
+1955: Rebel Without a Cause; Lady and the Tramp
+1956: The Searchers; The Ten Commandments
+1957: 12 Angry Men; The Bridge on the River Kwai; The Seventh Seal
+1958: Vertigo
+1959: Some Like It Hot; North by Northwest; Ben-Hur; Sleeping Beauty
+1960: Psycho; Spartacus; The Apartment; The Magnificent Seven
+1961: West Side Story; Breakfast at Tiffany's; One Hundred and One Dalmatians
+1962: Lawrence of Arabia; To Kill a Mockingbird; Dr. No
+1963: The Great Escape; The Birds
+1964: Mary Poppins; My Fair Lady; Dr. Strangelove; A Fistful of Dollars; Goldfinger
+1965: The Sound of Music; Doctor Zhivago
+1966: The Good, the Bad and the Ugly; Who's Afraid of Virginia Woolf?
+1967: The Graduate; Bonnie and Clyde; The Jungle Book; Cool Hand Luke
+1968: 2001: A Space Odyssey; Planet of the Apes; Rosemary's Baby; Night of the Living Dead; Oliver!; Chitty Chitty Bang Bang
+1969: Butch Cassidy and the Sundance Kid; Midnight Cowboy; Easy Rider; The Italian Job
+1970: Patton; The Aristocats
+1971: Willy Wonka & the Chocolate Factory; A Clockwork Orange; Dirty Harry; The French Connection
+1972: The Godfather; Cabaret; Deliverance
+1973: The Exorcist; The Sting; Enter the Dragon; American Graffiti; The Wicker Man
+1974: The Godfather Part II; Chinatown; Blazing Saddles; Young Frankenstein; The Towering Inferno; The Texas Chain Saw Massacre
+1975: Monty Python and the Holy Grail; The Rocky Horror Picture Show; Dog Day Afternoon
+1976: Network; All the President's Men; Carrie; The Omen
+1977: Close Encounters of the Third Kind; Annie Hall; Saturday Night Fever; Smokey and the Bandit
+1978: Halloween; Animal House; The Deer Hunter; Dawn of the Dead
+1979: Apocalypse Now; Kramer vs. Kramer; Monty Python's Life of Brian; Mad Max; The Warriors; The Muppet Movie
+1980: Raging Bull; Friday the 13th; The Blues Brothers; Caddyshack; 9 to 5
+1981: Chariots of Fire; An American Werewolf in London; The Evil Dead; Mad Max 2
+1982: Gandhi; The Thing; Tootsie; First Blood; Poltergeist; Tron; Rocky III
+1983: Scarface; Return of the Jedi; Trading Places; Flashdance; WarGames; A Christmas Story
+1984: Indiana Jones and the Temple of Doom; Gremlins; The Karate Kid; This Is Spinal Tap; Footloose; A Nightmare on Elm Street; Beverly Hills Cop; The NeverEnding Story; Splash; Police Academy
+1985: Brazil; The Color Purple; Out of Africa; Weird Science; Teen Wolf; Cocoon
+1986: Platoon; The Fly; Labyrinth; Highlander; Little Shop of Horrors; Pretty in Pink; Blue Velvet; An American Tail; Crocodile Dundee; The Transformers: The Movie
+1987: RoboCop; Predator; Full Metal Jacket; Lethal Weapon; The Untouchables; Fatal Attraction; Moonstruck; Wall Street; Planes, Trains and Automobiles; The Lost Boys; Good Morning, Vietnam
+1988: Beetlejuice; Akira; Coming to America; The Naked Gun; Child's Play; Twins; Oliver & Company; The Land Before Time; Cinema Paradiso; A Fish Called Wanda
+1989: Batman; Indiana Jones and the Last Crusade; Back to the Future Part II; Do the Right Thing; Field of Dreams; Steel Magnolias; Kiki's Delivery Service; Honey, I Shrunk the Kids; Lethal Weapon 2
+1990: Ghost; Total Recall; Back to the Future Part III; Dances with Wolves; Misery; The Godfather Part III; Teenage Mutant Ninja Turtles; Kindergarten Cop; Awakenings
+1991: Terminator 2: Judgment Day; JFK; Point Break; The Addams Family; Hook; Cape Fear; Robin Hood: Prince of Thieves; Boyz n the Hood
+1992: Basic Instinct; A Few Good Men; Unforgiven; Sister Act; Wayne's World; Batman Returns; My Cousin Vinny; The Bodyguard; Reservoir Dogs; The Muppet Christmas Carol
+1993: The Fugitive; Philadelphia; Sleepless in Seattle; The Nightmare Before Christmas; Tombstone; The Piano; Cool Runnings; Dazed and Confused; Free Willy
+1994: Léon: The Professional; The Mask; Speed; Dumb and Dumber; True Lies; Interview with the Vampire; Four Weddings and a Funeral; The Santa Clause; Ace Ventura: Pet Detective; The Crow
+1995: Braveheart; Heat; Casino; Clueless; Jumanji; Babe; The Usual Suspects; Twelve Monkeys; Pocahontas; Die Hard with a Vengeance; GoldenEye; Bad Boys
+1996: Trainspotting; Scream; Mission: Impossible; Twister; Jerry Maguire; Matilda; Space Jam; Romeo + Juliet; The Rock; The Hunchback of Notre Dame
+1997: The Full Monty; The Fifth Element; L.A. Confidential; As Good as It Gets; Hercules; Liar Liar; Face/Off; Con Air; Austin Powers: International Man of Mystery; Boogie Nights; The Lost World: Jurassic Park; Life Is Beautiful; Anastasia
+1998: Armageddon; Mulan; A Bug's Life; There's Something About Mary; The Wedding Singer; American History X; Shakespeare in Love; The Parent Trap; Antz; Rush Hour; Lock, Stock and Two Smoking Barrels; Run Lola Run
+1999: American Beauty; The Green Mile; Toy Story 2; The Iron Giant; The Mummy; American Pie; Tarzan; The Blair Witch Project; 10 Things I Hate About You; Office Space; Eyes Wide Shut; Magnolia; Galaxy Quest; Being John Malkovich; Star Wars: Episode I - The Phantom Menace
+2000: Erin Brockovich; X-Men; Memento; Chicken Run; Almost Famous; Crouching Tiger, Hidden Dragon; Snatch; Miss Congeniality; Remember the Titans; Unbreakable; Requiem for a Dream; American Psycho; Billy Elliot; Meet the Parents; Bring It On; How the Grinch Stole Christmas; O Brother, Where Art Thou?
+2001: Donnie Darko; Ocean's Eleven; Moulin Rouge!; A Beautiful Mind; Legally Blonde; Zoolander; Training Day; Black Hawk Down; The Princess Diaries; Bridget Jones's Diary; The Fast and the Furious; The Royal Tenenbaums; Atlantis: The Lost Empire
+2002: The Lord of the Rings: The Two Towers; Harry Potter and the Chamber of Secrets; Chicago; The Pianist; Ice Age; Lilo & Stitch; Gangs of New York; The Bourne Identity; 28 Days Later; Signs; Minority Report; Bend It Like Beckham; City of God; My Big Fat Greek Wedding
+2003: The Lord of the Rings: The Return of the King; School of Rock; Lost in Translation; Kill Bill: Vol. 1; Elf; Big Fish; Mystic River; X2; Bruce Almighty; Oldboy; The Last Samurai; Freaky Friday; Master and Commander: The Far Side of the World
+2004: Harry Potter and the Prisoner of Azkaban; Spider-Man 2; Shrek 2; The Notebook; Anchorman: The Legend of Ron Burgundy; Napoleon Dynamite; Million Dollar Baby; The Aviator; Collateral; Howl's Moving Castle; The Polar Express; Hotel Rwanda; 13 Going on 30; Downfall
+2005: Batman Begins; Pride & Prejudice; Madagascar; Charlie and the Chocolate Factory; Walk the Line; Sin City; Wedding Crashers; V for Vendetta; King Kong; Corpse Bride; Crash; Mr. & Mrs. Smith
+2006: Casino Royale; Borat; The Prestige; Cars; Little Miss Sunshine; The Pursuit of Happyness; Children of Men; Happy Feet; 300; The Holiday; Night at the Museum
+2007: There Will Be Blood; Superbad; Zodiac; Atonement; Enchanted; Hot Fuzz; Transformers; Into the Wild; Sweeney Todd: The Demon Barber of Fleet Street; The Bourne Ultimatum; Hairspray; The Simpsons Movie
+2008: Iron Man; Kung Fu Panda; Twilight; Taken; Gran Torino; In Bruges; Step Brothers; The Curious Case of Benjamin Button; Bolt; Let the Right One In
+2009: Inglourious Basterds; District 9; Coraline; The Blind Side; Fantastic Mr. Fox; Zombieland; (500) Days of Summer; Star Trek; The Princess and the Frog; Sherlock Holmes; Moon
+2010: Toy Story 3; Shutter Island; How to Train Your Dragon; Tangled; The Fighter; True Grit; Despicable Me; Scott Pilgrim vs. the World; 127 Hours; Easy A
+2011: Drive; The Help; Harry Potter and the Deathly Hallows: Part 2; Midnight in Paris; The Artist; Rango; Thor; Captain America: The First Avenger; Moneyball; The Intouchables; Hugo
+2012: The Avengers; Life of Pi; Skyfall; Argo; Silver Linings Playbook; The Dark Knight Rises; Lincoln; Les Misérables; Wreck-It Ralph; Brave; Ted; Moonrise Kingdom; The Perks of Being a Wallflower
+2013: 12 Years a Slave; The Wolf of Wall Street; Her; American Hustle; Pacific Rim; Despicable Me 2; Man of Steel; The Conjuring; The Great Gatsby; Captain Phillips; Rush
+2014: Guardians of the Galaxy; Gone Girl; The Lego Movie; Birdman; Boyhood; The Imitation Game; John Wick; Big Hero 6; Edge of Tomorrow; The Theory of Everything; Nightcrawler; Kingsman: The Secret Service
+2015: The Revenant; Spotlight; Star Wars: The Force Awakens; Jurassic World; Ex Machina; The Big Short; Room; Cinderella; Ant-Man; Creed; The Hateful Eight
+2016: Moonlight; Deadpool; Rogue One: A Star Wars Story; Finding Dory; Hacksaw Ridge; Manchester by the Sea; The Jungle Book; Sing; Hidden Figures; The Nice Guys; Train to Busan; Your Name
+2017: The Shape of Water; Lady Bird; Baby Driver; Wonder Woman; Logan; Blade Runner 2049; The Greatest Showman; It; Call Me by Your Name; Three Billboards Outside Ebbing, Missouri; Thor: Ragnarok; Paddington 2; Beauty and the Beast
+2018: Green Book; Bohemian Rhapsody; A Star Is Born; Hereditary; Roma; Crazy Rich Asians; Avengers: Infinity War; Incredibles 2; Isle of Dogs; The Favourite; Ready Player One; Mary Poppins Returns
+2019: 1917; Avengers: Endgame; Once Upon a Time in Hollywood; Jojo Rabbit; Little Women; Marriage Story; The Irishman; Toy Story 4; Frozen II; The Lion King; Aladdin; Ford v Ferrari; Us; Midsommar; Uncut Gems; Klaus
+2020: Tenet; Nomadland; Onward; The Invisible Man; Palm Springs; Wolfwalkers; Sonic the Hedgehog
+2021: Spider-Man: No Way Home; The Power of the Dog; CODA; Luca; No Time to Die; The Suicide Squad; Free Guy; Don't Look Up; Belfast; Cruella
+2022: Top Gun: Maverick; Avatar: The Way of Water; The Batman; The Banshees of Inisherin; Glass Onion: A Knives Out Mystery; Elvis; Turning Red; Nope; Puss in Boots: The Last Wish; The Fabelmans; All Quiet on the Western Front; Tár; RRR
+2023: Poor Things; The Super Mario Bros. Movie; Killers of the Flower Moon; The Holdovers; Spider-Man: Across the Spider-Verse; Guardians of the Galaxy Vol. 3; Past Lives; Anatomy of a Fall; The Zone of Interest; The Boy and the Heron; Wonka; John Wick: Chapter 4; Saltburn; Elemental
+2024: Wicked; The Wild Robot; Dune: Part Two; Inside Out 2; Deadpool & Wolverine; Anora; Conclave; The Substance; Moana 2; Gladiator II; Twisters; Challengers; Despicable Me 4; A Complete Unknown; The Brutalist; Flow; Beetlejuice Beetlejuice; Alien: Romulus; Furiosa: A Mad Max Saga
+1978: Jaws 2
+1986: Aliens
+1992: Home Alone 2: Lost in New York
+2003: The Matrix Reloaded
+2010: Alice in Wonderland
+2016: Ghostbusters
+2019: Dumbo
+2024: Mean Girls
+1984: Dune
+1998: Godzilla
+2005: War of the Worlds
+1980: Superman II
+1990: Die Hard 2
+1980: Flash Gordon
+1988: Dirty Rotten Scoundrels
+1932: Scarface
+1964: Zulu
+2023: The Little Mermaid
+2025: Lilo & Stitch

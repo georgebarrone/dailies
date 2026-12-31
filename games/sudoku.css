@@ -1,0 +1,27 @@
+.g-sudoku{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;align-items:center}
+.g-sudoku-wrap{flex:1;min-height:0;width:100%;display:grid;place-items:center;container-type:size}
+.g-sudoku-grid{--c:min(68px,calc((100cqw - 20px)/6),calc((100cqh - 8px)/6));display:grid;grid-template-columns:repeat(6,var(--c));grid-auto-rows:var(--c);border:2px solid var(--fg)}
+.g-sudoku .g-sudoku-cell{width:var(--c);height:var(--c);padding:0;min-width:0;border-radius:0;background:var(--bg);border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;place-items:center;position:relative;font-size:calc(var(--c)*.56);font-weight:500;line-height:1;color:#1f6fbd}
+:root.dark .g-sudoku .g-sudoku-cell{color:#8cc4ff}
+.g-sudoku .g-sudoku-cell.g-sudoku-er{border-right:2px solid var(--fg)}
+.g-sudoku .g-sudoku-cell.g-sudoku-eb{border-bottom:2px solid var(--fg)}
+.g-sudoku .g-sudoku-cell.g-sudoku-lc{border-right:0}
+.g-sudoku .g-sudoku-cell.g-sudoku-lr{border-bottom:0}
+.g-sudoku .g-sudoku-cell.g-sudoku-given{color:var(--fg);font-weight:800}
+.g-sudoku .g-sudoku-cell.g-sudoku-peer{background:var(--card)}
+.g-sudoku .g-sudoku-cell.g-sudoku-same{background:var(--word)}
+.g-sudoku .g-sudoku-cell.g-sudoku-cur{background:var(--sel);box-shadow:inset 0 0 0 3px var(--fg)}
+:root.dark .g-sudoku .g-sudoku-cell.g-sudoku-cur{color:#fff}
+.g-sudoku .g-sudoku-cell.g-sudoku-clash{color:var(--bad)}
+.g-sudoku .g-sudoku-cell.g-sudoku-clash::after{content:"";position:absolute;top:9%;right:9%;width:16%;height:16%;border-radius:50%;background:var(--bad)}
+.g-sudoku .g-sudoku-cell.g-sudoku-bad{color:var(--bad);text-decoration:line-through;text-decoration-thickness:3px}
+.g-sudoku .g-sudoku-cell:focus-visible{outline-offset:-3px;z-index:1}
+.g-sudoku-notes{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);width:100%;height:100%;padding:8% 4%;color:var(--fg)}
+.g-sudoku-notes i{display:grid;place-items:center;font:600 calc(var(--c)*.24)/1 system-ui,sans-serif}
+.g-sudoku-tools,.g-sudoku-pad{flex:none;width:100%;max-width:440px;display:grid;gap:6px;padding:0 8px}
+.g-sudoku-tools{grid-template-columns:repeat(4,1fr);margin-bottom:8px}
+.g-sudoku-tools .btn{padding:8px 2px;font-size:15px;white-space:nowrap}
+.g-sudoku-tools .btn:disabled{opacity:.4;cursor:default}
+.g-sudoku-pad{grid-template-columns:repeat(6,1fr);padding-bottom:10px}
+.g-sudoku-pad .btn{min-height:52px;padding:0;font-size:24px}
+.g-sudoku-result{width:100%;margin:0;text-align:center;font-weight:600}

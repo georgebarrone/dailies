@@ -1,0 +1,27 @@
+.g-circuits{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;align-items:center}
+.g-circuits [hidden]{display:none!important}
+.g-circuits .mbar{max-width:520px}
+.g-circuits .mbar .sub{margin:0}
+.g-circuits .area{flex:1;min-height:0;width:100%;max-width:520px;display:grid;place-items:center;padding:4px 8px;container-type:size}
+.g-circuits .grid-l{--gap:clamp(14px,3.4cqh,24px);--bw:min(132px,calc((100cqw - (var(--w) - 1) * var(--gap)) / var(--w)));--bh:min(56px,calc((100cqh - (var(--h) - 1) * var(--gap)) / var(--h)));display:grid}
+/* Type size follows the box width and the letter count (--n), so the longest word fits. */
+.g-circuits .bx{width:100%;height:100%;min-width:0;padding:0;border:2px solid var(--line);border-radius:9px;display:flex;align-items:center;justify-content:center;position:relative;font-weight:700;font-size:min(17px,calc((var(--bw) - 8px) / (var(--n,6) * .74)));text-transform:uppercase;white-space:nowrap;line-height:1}
+.g-circuits .clue{background:var(--card);border-color:var(--card)}
+.g-circuits .blank{background:var(--bg);border-color:var(--strong);border-style:dashed}
+.g-circuits .blank.empty{color:var(--mut)}
+.g-circuits .blank.sel{border:3px solid var(--fg);background:var(--word)}
+.g-circuits .blank.got{border-style:solid;border-color:var(--g);background:var(--g);color:#fff;cursor:default}
+.g-circuits .blank.missed{border-style:solid;font-style:italic;color:var(--mut);cursor:default}
+.g-circuits .blank:disabled{opacity:1}
+.g-circuits .blank u{text-underline-offset:3px;text-decoration-thickness:2px}
+.g-circuits .blank i{position:absolute;top:1px;right:4px;font:700 11px/1.2 system-ui}
+.g-circuits .arrow{position:relative;color:var(--strong)}
+.g-circuits .arrow::before,.g-circuits .arrow::after{content:"";position:absolute;left:50%;top:50%}
+.g-circuits .arrow.right::before{width:100%;height:3px;background:currentColor;transform:translate(-50%,-50%)}
+.g-circuits .arrow.down::before{width:3px;height:100%;background:currentColor;transform:translate(-50%,-50%)}
+.g-circuits .arrow.right::after{border:6px solid transparent;border-left:8px solid var(--fg);border-right:0;left:auto;right:0;transform:translateY(-50%)}
+.g-circuits .arrow.down::after{border:6px solid transparent;border-top:8px solid var(--fg);border-bottom:0;top:auto;bottom:0;transform:translateX(-50%)}
+.g-circuits .sub{flex:none}
+.g-circuits .tools{display:flex;gap:10px;padding:4px;flex:none}
+.g-circuits .tools .btn{min-height:40px;padding:6px 16px}
+.g-circuits .tools .btn:disabled{opacity:.45;cursor:default}

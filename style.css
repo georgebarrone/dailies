@@ -72,3 +72,5 @@ dialog h2{margin:2px 40px 14px 0;font-size:20px}dialog h3{font-size:16px;margin:
 @media(min-width:760px) and (min-height:560px){.clues{display:block}.cbar{border-radius:8px}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-delay:0s!important;transition:none!important}}
 @media(min-width:760px) and (min-height:560px) and (hover:hover) and (pointer:fine){.mini~.kb{display:none}.cbar{margin-bottom:20px}}
+.item{display:flex;background:var(--card);border-radius:14px;overflow:hidden}.item .card{border-radius:0;background:none;padding:12px 14px;flex:1;min-width:0;grid-template-columns:48px 1fr;gap:0 14px}.item .card svg{width:48px}.item .card b{font-size:18px}
+.past{padding:0 16px;color:var(--mut);font-size:14px;font-weight:600;border-left:1px solid var(--line)}.home{gap:10px;padding-top:16px}
